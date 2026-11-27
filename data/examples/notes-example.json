@@ -1,0 +1,33 @@
+{
+  "57": {
+    "idea": "White's king is boxed in by its own pawns on g2 and h2, and the rook on a1 can't reach the first rank past its own bishop on d1. A queen check on the back rank is mate.",
+    "setup": "`Bxc5` grabbed your knight, but that bishop was the piece guarding e1.",
+    "hints": ["White's king has no breathing room. Which rank has nobody guarding it anymore?"],
+    "steps": ["`…Qe1#` is checkmate. The queen covers f1, f2 and h1, White's own pawns block g2 and h2, and the bishop on d1 can't take — bishops only move diagonally."],
+    "alts": {
+      "1:b6c5": "The natural recapture, but your queen on e4 is hanging: `Qxe4` takes it and you're lost. Look for mate before grabbing material!",
+      "1:d6c5": "Same problem as the other recapture: your queen on e4 is attacked, and after `Qxe4` you're lost.",
+      "1:e4c2": "Swapping queens throws the win away: after `Bxc2` the position is only equal."
+    }
+  },
+  "130": {
+    "idea": "Black just took your rook on e1, but the knight on d8 is loose. Take it with check first — then recapture on e1 and you come out a whole piece up.",
+    "setup": "`…Rxe1` took your rook, counting on the automatic recapture.",
+    "hints": [
+      "Before recapturing, is there a capture that comes with check?",
+      "Black's rook is still standing on e1. Collect what you're owed."
+    ],
+    "steps": [
+      "`Qxd8+` grabs the undefended knight — with check, so Black has no time to rescue the rook on e1.",
+      "`…Kh7` is the most stubborn reply. Blocking with `…Re8` doesn't help: `Qxe8+` simply takes the rook too.",
+      "Now `Nxe1` wins back the rook. You've picked up the knight for free and stay a piece up — a winning endgame."
+    ],
+    "order": "The in-between check is everything. Recapture first with `Nxe1` and Black saves the knight with `…Ne6`: level material, equal game. Played first, `Qxd8+` takes the knight with tempo, and the rook on e1 is still there to be taken.",
+    "alts": {
+      "1:f3e1": "The natural recapture, but it lets Black off the hook: after `…Ne6` the knight is safe and material is level. Take the knight first — with check.",
+      "1:d7d5": "Grabbing a pawn ignores the rook on e1: after `…Re8` Black keeps the extra material and you're losing.",
+      "1:d7f7": "`Qxf7+` is a check, but the knight on d8 simply takes: after `…Nxf7` you've lost your queen.",
+      "3:d8d5": "Too greedy: Black saves the rook with `…Re2` and stays ahead. Take the rook while you can!"
+    }
+  }
+}

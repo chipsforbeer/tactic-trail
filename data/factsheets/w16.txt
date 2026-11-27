@@ -1,0 +1,2135 @@
+=== LEVEL 376 ===
+Lichess puzzle ji4BE, rating 2362, themes: advantage opening short
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): rnb1kb1r/pp2pppp/2p2n2/8/3qp3/2N5/PPPNBPPP/R1BQK2R b KQkq - 1 6
+Setup move: 6... Bg4  [c8g4]
+
+PUZZLE START (White to move): rn2kb1r/pp2pppp/2p2n2/8/3qp1b1/2N5/PPPNBPPP/R1BQK2R w KQkq - 2 7
+  White: Ke1 Qd1 Ra1 Rh1 Be2 Bc1 Nc3 Nd2 a2 b2 c2 f2 g2 h2
+  Black: Ke8 Qd4 Ra8 Rh8 Bf8 Bg4 Nb8 Nf6 a7 b7 e7 f7 g7 h7 c6 e4
+  Material: White 37, Black 39 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 7. Bxg4 e3 8. Nde4
+
+--- ply 1: SOLVER (White) plays Bxg4 [e2g4] ---
+  captures bishop on g4
+  After it, the bishop on g4 can be captured by knight f6; defended by queen d1
+  Material after: White 37, Black 36
+  Threat (what White would play if Black passed): 7. Ndxe4 Qxd1+ 8. Bxd1 Nxe4 9. Nxe4 Na6 10. c3 e6 11. Be2 Nc7 12. Nd2 h6 → +6.49
+  Engine scores for White's options here (32 legal; solver's point of view, best first, then other checks/captures):
+    Bxg4 [e2g4] → +5.22 (SOLUTION, captures bishop)
+        line: 7. Bxg4 e3 8. Nde4 exf2+ 9. Nxf2 Qe5+ 10. Be2 e6 11. Qd3 Nbd7 12. Bd2 O-O-O
+    Ndxe4 [d2e4] → -1.52 (captures pawn)
+        line: 7. Ndxe4 Qxd1+ 8. Kxd1 h5 9. h3 Bxe2+ 10. Kxe2 Nbd7 11. Nxf6+ Nxf6 12. g3 e5
+    O-O [e1g1] → -2.01
+        line: 7. O-O e3 8. fxe3 Qxe3+ 9. Kh1 Bxe2 10. Nxe2 Nbd7 11. Nc4 Qc5 12. b3 Nb6
+    h3 [h2h3] → -2.03
+        line: 7. h3 Bf5 8. O-O e6 9. Ndxe4 Qxd1 10. Nxf6+ gxf6 11. Bxd1 Nd7 12. Ne2 Bg6
+    Rf1 [h1f1] → -2.15
+        line: 7. Rf1 Bf5 8. g4 Bg6 9. g5 Nd5 10. Ndxe4 Qxd1+ 11. Bxd1 Nd7 12. h4 Nxc3
+    Kf1 [e1f1] → -2.38
+        line: 7. Kf1 h5 8. Bxg4 hxg4 9. Qe2 Nbd7 10. g3 e3 11. Nc4 Ne5 12. Nxe5 Qxe5
+    Ncxe4 [c3e4] → -4.80 (captures pawn)
+        line: 7. Ncxe4 Nxe4 8. Nxe4 Qxe4 9. f3 Bxf3 10. gxf3 Qh4+ 11. Kf1 e6 12. Kg2 Nd7
+
+--- ply 2: OPPONENT (Black) plays e3 [e4e3] ---
+  After it, the pawn on e3 now attacks: knight d2 (defended), pawn f2 (defended); can be captured by pawn f2; defended by queen d4
+  Material after: White 37, Black 36
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    e3 [e4e3] → +5.27 (SOLUTION)
+        line: 7... e3 8. Nde4 exf2+ 9. Nxf2 Qxd1+ 10. Bxd1 e6 11. Nce4 Nbd7 12. O-O O-O-O 13. Ng5
+    h5 [h7h5] → +5.92
+        line: 7... h5 8. Be2 Qe5 9. Nc4 Qf5 10. O-O Nbd7 11. a4 O-O-O 12. Qe1 e6
+    Qe5 [d4e5] → +5.99
+        line: 7... Qe5 8. Nc4 Qc7 9. g3 h5 10. Bh3 Nbd7 11. Bf4 e5 12. Bg5 b5 13. Nd2
+    e5 [e7e5] → +6.02
+        line: 7... e5 8. Nb3 Qxd1+ 9. Bxd1 Nbd7 10. O-O Bb4 11. a4 Bxc3 12. bxc3 Nd5 13. c4
+    Nxg4 [f6g4] → +6.26 (captures bishop)
+        line: 7... Nxg4 8. Qxg4 e6 9. Nb3 f5 10. Qe2 Qd6 11. Bd2 Be7 12. O-O-O Nd7 13. f3
+
+--- ply 3: SOLVER (White) plays Nde4 [d2e4] ---
+  After it, the knight on e4 now attacks: knight f6 (defended); can be captured by knight f6, queen d4; defended by knight c3
+  Material after: White 37, Black 36
+  Threat (what White would play if Black passed): 8. Qxd4 Nxg4 9. Bxe3 Nd7 10. Qd2 e5 11. Rd1 O-O-O → +9.87
+  Engine scores for White's options here (38 legal; solver's point of view, best first, then other checks/captures):
+    Nde4 [d2e4] → +5.21 (SOLUTION)
+        line: 8. Nde4 exf2+ 9. Nxf2 Qe5+ 10. Be2 e6 11. Nd3 Qc7 12. Bf4 Bd6 13. Bxd6 Qxd6
+    Bc8 [g4c8] → -0.63
+        line: 8. Bc8 exd2+ 9. Bxd2 Qb6 10. Qe2 Na6 11. Bh3 e6 12. O-O-O O-O-O 13. g4 Nd5
+    Bf3 [g4f3] → -0.84
+        line: 8. Bf3 exd2+ 9. Bxd2 e6 10. Qe2 Nbd7 11. O-O-O Bc5 12. Rhf1 Qe5 13. g4 Bd4
+    Bh3 [g4h3] → -0.94
+        line: 8. Bh3 exd2+ 9. Bxd2 Qe5+ 10. Ne2 e6 11. O-O Nbd7 12. Bc3 Qh5 13. Nf4 Qxd1
+    h3 [h2h3] → -1.04
+        line: 8. h3 exd2+ 9. Bxd2 e6 10. Qe2 h5 11. Bf3 Nbd7 12. O-O-O Bc5 13. Rhf1 Qe5
+    Be2 [g4e2] → -1.10
+        line: 8. Be2 exd2+ 9. Qxd2 Qe5 10. Qd3
+    fxe3 [f2e3] → -1.78 (captures pawn)
+        line: 8. fxe3 Qxg4 9. Qxg4 Nxg4 10. Ke2 g6 11. h3 Nf6 12. a4 Bg7 13. Rd1 Na6
+    Bd7+ [g4d7] → -4.97 (check)
+        line: 8. Bd7+ Nbxd7 9. fxe3 Qxe3+ 10. Qe2 Qxe2+ 11. Kxe2 h5 12. a4 Rh6 13. Nf3 Rg6
+
+
+=== LEVEL 377 ===
+Lichess puzzle vwBz3, rating 2364, themes: crushing defensiveMove endgame master pawnEndgame short
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): 8/8/1k2P3/1p3p2/p1pK3p/P6P/1P6/8 b - - 0 42
+Setup move: 42... Kc6  [b6c6]
+
+PUZZLE START (White to move): 8/8/2k1P3/1p3p2/p1pK3p/P6P/1P6/8 w - - 1 43
+  White: Kd4 e6 a3 h3 b2
+  Black: Kc6 b5 f5 a4 c4 h4
+  Material: White 4, Black 5 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 43. Ke5 f4 44. Kf6
+
+--- ply 1: SOLVER (White) plays Ke5 [d4e5] ---
+  After it, the king on e5 now attacks: pawn f5 (undefended)
+  Material after: White 4, Black 5
+  Threat (what White would play if Black passed): 43. Kf6 c3 44. bxc3 Kd5 45. e7 f4 46. e8=Q Kc4 47. Qc6+ Kb3 48. Qxb5+ Ka2 → +8.93
+  Engine scores for White's options here (6 legal; solver's point of view, best first, then other checks/captures):
+    Ke5 [d4e5] → +7.73 (SOLUTION)
+        line: 43. Ke5 b4 44. Kf6 bxa3 45. bxa3 Kd5 46. e7 f4 47. e8=Q Kd4 48. Qe5+ Kd3
+    e7 [e6e7] → -6.53
+        line: 43. e7 Kd7 44. Kc5 f4 45. Kd4 Kxe7 46. Ke4 Kd6 47. Kd4 Kd7 48. Ke4 b4
+    Kc3 [d4c3] → -7.64
+        line: 43. Kc3 Kd6 44. e7 Kxe7 45. Kd2 Kd6 46. Ke2 Ke5 47. Kd1 Kd5 48. Ke1 Ke4
+    Ke3 [d4e3] → -8.78
+        line: 43. Ke3 Kd6 44. e7 Kxe7 45. Kd4 Ke6 46. Kc5 f4 47. Kxb5 Kd5 48. Kxa4 f3
+    b4 [b2b4] → -8.99
+        line: 43. b4 Kd6 44. e7 Kxe7 45. Kc5 c3 46. Kxb5 Kd6 47. Kxa4 c2 48. Kb3 c1=Q
+    b3 [b2b3] → -10.50
+        line: 43. b3 cxb3 44. Kc3 Kd6 45. Kb2 Kxe6 46. Kc3 Ke7 47. Kd3 f4 48. Kd2 f3
+
+--- ply 2: OPPONENT (Black) plays f4 [f5f4] ---
+  After it, the pawn on f4 can be captured by king e5; defended by nothing
+  Material after: White 4, Black 5
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    c3 [c4c3] → +7.09
+        line: 43... c3 44. bxc3 b4 45. cxb4 f4 46. b5+ Kc7 47. b6+ Kxb6 48. e7 f3 49. e8=Q
+    b4 [b5b4] → +8.45
+        line: 43... b4 44. Kf6 bxa3 45. bxa3 Kc5 46. e7 Kd4 47. e8=Q Kd3 48. Qd7+ Kc3 49. Ke5
+    f4 [f5f4] → +8.97 (SOLUTION)
+        line: 43... f4 44. Kf6 Kd5 45. e7 c3 46. e8=Q cxb2 47. Qe5+ Kc4 48. Qxb2 f3 49. Ke5
+    Kc7 [c6c7] → +9.15
+        line: 43... Kc7 44. Kf6 c3 45. bxc3 Kd6 46. e7 Kd5 47. e8=Q Kc4 48. Qc6+ Kb3 49. Qxb5+
+    Kb6 [c6b6] → +9.51
+        line: 43... Kb6 44. e7 c3 45. bxc3 Kc5 46. e8=Q Kc4 47. Qc8+ Kd3 48. Kxf5 Ke2 49. Qc6
+
+--- ply 3: SOLVER (White) plays Kf6 [e5f6] ---
+  Material after: White 4, Black 5
+  Threat (what White would play if Black passed): 44. e7 Kd5 45. e8=Q Kd4 46. Qe2 b4 47. axb4 a3 48. Qe5+ Kd3 49. Qc3+ Ke4 → +8.72
+  Engine scores for White's options here (8 legal; solver's point of view, best first, then other checks/captures):
+    Kf6 [e5f6] → +8.05 (SOLUTION)
+        line: 44. Kf6 b4 45. e7 Kd7 46. Kf7 Kd6 47. e8=Q bxa3 48. bxa3 Kd5 49. Qe2 Kd4
+    Kxf4 [e5f4] → -6.10 (captures pawn)
+        line: 44. Kxf4 Kd6 45. Kf5 Ke7 46. Ke4 Kxe6 47. Kd4 Kd6 48. Kc3 Kc5 49. Kc2 Kd4
+    e7 [e6e7] → -6.66
+        line: 44. e7 Kd7 45. Kxf4 b4 46. axb4 c3 47. bxc3 a3 48. e8=Q+ Kxe8 49. Kg5 a2
+    Ke4 [e5e4] → -7.11
+        line: 44. Ke4 Kd6 45. Kxf4 Kxe6 46. Ke3 Ke5 47. Kd2 Kf4 48. Kc3 Kg3 49. Kb4 Kxh3
+    Kd4 [e5d4] → -8.16
+        line: 44. Kd4 Kd6 45. Ke4 Kxe6 46. Kxf4 b4 47. axb4 c3 48. bxc3 a3 49. c4 a2
+    Kf5 [e5f5] → -8.36
+        line: 44. Kf5 f3 45. e7 Kd7 46. e8=Q+ Kxe8 47. Kg5
+
+
+=== LEVEL 378 ===
+Lichess puzzle aZ0Wn, rating 2368, themes: advantage fork long middlegame
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 2r3k1/p1q1p1bp/1p2b1p1/3pP1B1/1P1P2P1/P1N4P/3Q3K/5R2 w - - 5 26
+Setup move: 26. Nb5  [c3b5]
+
+PUZZLE START (Black to move): 2r3k1/p1q1p1bp/1p2b1p1/1N1pP1B1/1P1P2P1/P6P/3Q3K/5R2 b - - 6 26
+  White: Kh2 Qd2 Rf1 Bg5 Nb5 e5 b4 d4 g4 a3 h3
+  Black: Kg8 Qc7 Rc8 Bg7 Be6 a7 e7 h7 b6 g6 d5
+  Material: White 26, Black 26 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 26... Qc4 27. Nxa7 Qxf1 28. Nxc8 Bxc8
+
+--- ply 1: SOLVER (Black) plays Qc4 [c7c4] ---
+  After it, the queen on c4 now attacks: knight b5 (undefended), pawn b4 (defended), pawn d4 (defended), rook f1 (undefended)
+  Material after: White 26, Black 26
+  Threat (what Black would play if White passed): 27... Qxf1 28. Nxa7 Rc7 29. Be3 Qc4 30. Nb5 Qxb5 31. h4 Qe8 32. Bh6 Bxh6 33. Qxh6 → +7.98
+  Engine scores for Black's options here (31 legal; solver's point of view, best first, then other checks/captures):
+    Qc4 [c7c4] → +4.48 (SOLUTION)
+        line: 26... Qc4 27. Nxa7 Qxf1 28. Nxc8 Bxc8 29. a4 Bf8 30. Qc2 Qc4 31. Qxc4 dxc4 32. Kg3
+    Qb7 [c7b7] → -0.19
+        line: 26... Qb7 27. Nc3 Qa6 28. Rf3 Qxa3 29. Bxe7 a5 30. Kg3 Qa1 31. Ne2 Re8 32. Bg5
+    Qd7 [c7d7] → -0.23
+        line: 26... Qd7 27. Nc3 Rf8 28. Rg1 Rf3 29. Rg3 Rxg3 30. Kxg3 Bf7 31. Ne2 Bf8 32. Kf2
+    Bxe5+ [g7e5] → -0.73 (captures pawn, check)
+        line: 26... Bxe5+ 27. dxe5 Qc4 28. Rf2 Qxb5 29. Bxe7 Qd7 30. Bd6 Kg7 31. Kg3 h6 32. Rf6
+    Qc2 [c7c2] → -0.89
+        line: 26... Qc2 27. Rc1 Qe4 28. Nc7 Bd7 29. Re1 Qf3 30. Re3 Qf1 31. Nxd5 Bf8 32. Kg3
+    Qc6 [c7c6] → -1.18
+        line: 26... Qc6 27. Nxa7 Qc4 28. Nxc8 Qxf1 29. Nxe7+ Kf7 30. Nc6 Bd7 31. Nd8+ Kg8 32. e6
+    Qxe5+ [c7e5] → -8.49 (captures pawn, check)
+        line: 26... Qxe5+ 27. dxe5 h5 28. gxh5 gxh5 29. Kg1 Rc4 30. Rf2 Kh7 31. Nxa7 Bxe5 32. Nc6
+    Bxg4 [e6g4] → -8.58 (captures pawn)
+        line: 26... Bxg4 27. Nxc7 Bf5 28. Rxf5 gxf5 29. Nxd5 Kh8 30. Bxe7 h6 31. Qa2 f4 32. Nxf4
+
+--- ply 2: OPPONENT (White) plays Nxa7 [b5a7] ---
+  captures pawn on a7
+  After it, the knight on a7 now attacks: rook c8 (defended)
+  Material after: White 26, Black 25
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Nxa7 [b5a7] → +3.84 (SOLUTION, captures pawn)
+        line: 27. Nxa7 Qxf1 28. Nxc8 Bxc8 29. Bxe7 Bd7 30. Bh4 Be8 31. Qg5 Qe2+ 32. Kg3
+    Rf2 [f1f2] → +5.07
+        line: 27. Rf2 Qxb5 28. Bxe7 Qa4 29. Bf6 Bf8 30. Qg5 Qe8 31. Qd2 h6 32. Qd3 Bf7
+    Rc1 [f1c1] → +5.11
+        line: 27. Rc1 Qxb5 28. Bxe7 Rc6 29. Bf6 Rxc1 30. Qxc1 Qc4 31. Qd2 Bf8 32. Bd8 Qb3
+    Kg2 [h2g2] → +5.22
+        line: 27. Kg2 Qxb5 28. Bxe7 Qa4 29. Rc1 Qa6
+    Rf3 [f1f3] → +5.34
+        line: 27. Rf3 Qxb5 28. Bxe7 Qc4 29. Bf6 Qc2 30. Qxc2 Rxc2+ 31. Kg3 Bf8 32. b5 Rc4
+
+--- ply 3: SOLVER (Black) plays Qxf1 [c4f1] ---
+  captures rook on f1
+  After it, the queen on f1 now attacks: pawn h3 (defended)
+  Material after: White 21, Black 25
+  Threat (what Black would play if White passed): 28... Rc7 29. Nb5 Qxb5 30. Kg2 Qc4 31. Bh4 Rc8 32. Bxe7 Qc1 33. Qf2 Qc2 34. Qxc2 → +8.07
+  Engine scores for Black's options here (36 legal; solver's point of view, best first, then other checks/captures):
+    Qxf1 [c4f1] → +4.75 (SOLUTION, captures rook)
+        line: 27... Qxf1 28. Nxc8 Bxc8 29. a4 h5 30. Qc2 Bd7 31. a5 hxg4 32. hxg4 bxa5 33. bxa5
+    Rf8 [c8f8] → -0.54
+        line: 27... Rf8 28. Rc1 Qb3 29. Rc3 Rf2+ 30. Qxf2 Qxc3 31. b5 Bd7 32. Qe3 Qc2+ 33. Qd2
+    Bxe5+ [g7e5] → -1.00 (captures pawn, check)
+        line: 27... Bxe5+ 28. Kg2 Rc7 29. Qf2 Bg7 30. Rc1 Rxa7 31. Rxc4 dxc4 32. Qg3 Bd5+ 33. Kf1
+    Bh6 [g7h6] → -1.13
+        line: 27... Bh6 28. Bxh6 Qxf1 29. Nxc8 Bxc8 30. a4 Kf7 31. Kg3 Qg1+ 32. Kh4 Ke8 33. Qe3
+    Re8 [c8e8] → -1.64
+        line: 27... Re8 28. Rc1 Qa6 29. Nc6 Bf8 30. Rc3 Bd7 31. Qe3 Rc8 32. Nxe7+ Bxe7 33. Rxc8+
+    h5 [h7h5] → -1.65
+        line: 27... h5 28. Nxc8 Qxf1 29. Nxe7+ Kf7 30. Nc6 Bd7 31. Nd8+ Ke8 32. Qg2 Qxg2+ 33. Kxg2
+    Bxg4 [e6g4] → -5.86 (captures pawn)
+        line: 27... Bxg4 28. Nxc8 Qxf1 29. Nxe7+ Kf7 30. hxg4 h6 31. Bh4 g5 32. Nxd5 gxh4 33. Qf4+
+    Qxb4 [c4b4] → -9.04 (captures pawn)
+        line: 27... Qxb4 28. axb4 Rc7 29. Ra1 Bd7 30. Bxe7 h6 31. Bf6 Bf8
+    Qxd4 [c4d4] → -9.24 (captures pawn)
+        line: 27... Qxd4 28. Qxd4 Rc2+ 29. Kg1 Kh8 30. Rf2 Rc4 31. Qxb6 h6 32. Qxe6 hxg5 33. Qf7
+    Qe2+ [c4e2] → -9.42 (check)
+        line: 27... Qe2+ 28. Qxe2 Rc7 29. Nb5 Rc8 30. Qg2 Bf8
+
+--- ply 4: OPPONENT (White) plays Nxc8 [a7c8] ---
+  captures rook on c8
+  After it, the knight on c8 now attacks: pawn e7 (undefended), pawn b6 (undefended); can be captured by bishop e6; defended by nothing
+  Material after: White 21, Black 20
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Nxc8 [a7c8] → +4.44 (SOLUTION, captures rook)
+        line: 28. Nxc8 Bxc8 29. a4 Bd7 30. a5 bxa5 31. bxa5 Bf8 32. Qc2 Qb5
+    b5 [b4b5] → +6.88
+        line: 28. b5 Ra8 29. Nc6 Rxa3 30. Qg2 Qxg2+ 31. Kxg2 Bf8 32. Nd8
+    Qg2 [d2g2] → +6.98
+        line: 28. Qg2 Qxg2+ 29. Kxg2 Rc7 30. Nb5 Rc4 31. Bxe7 Bf8 32. Bg5 Rc2+ 33. Kf3
+    a4 [a3a4] → +7.39
+        line: 28. a4 Rc7 29. Nb5 Rc4 30. Na7 Bd7 31. b5 Qb1 32. e6 Bxe6 33. Qe3 Rc2+
+    h4 [h3h4] → +7.95
+        line: 28. h4 Rc7 29. Be3 Rxa7 30. h5 Rxa3 31. h6 Ra1 32. Qg2 Bxe5+ 33. dxe5 Qxg2+
+
+--- ply 5: SOLVER (Black) plays Bxc8 [e6c8] ---
+  captures knight on c8
+  After it, the bishop on c8 now attacks: pawn g4 (defended)
+  Material after: White 18, Black 20
+  Threat (what Black would play if White passed): 29... Bf8 30. Qc1 Qf2+ 31. Kh1 Bd7 32. Qc7 Qf1+ 33. Kh2 Ba4 34. Qc8 Qf2+ 35. Kh1 → +5.14
+  Engine scores for Black's options here (37 legal; solver's point of view, best first, then other checks/captures):
+    Bxc8 [e6c8] → +4.39 (SOLUTION, captures knight)
+        line: 28... Bxc8 29. a4 Bf8 30. Qc2 Qc4 31. Qxc4 dxc4 32. Kg3 c3 33. Kf4 Bb7 34. Ke3
+    Qc4 [f1c4] → -0.02
+        line: 28... Qc4 29. Nxe7+ Kf7 30. Kg3 h6 31. Qf4+ Ke8 32. Bxh6 Bxh6 33. Qxh6 Qc3+ 34. Kh4
+    Kf7 [g8f7] → -0.03
+        line: 28... Kf7 29. Nxe7 Qc4 30. Qf2+ Ke8 31. Kh1 b5 32. Kg2 Bf8 33. Nf5 gxf5 34. gxf5
+    Bxe5+ [g7e5] → -0.05 (captures pawn, check)
+        line: 28... Bxe5+ 29. dxe5 Bxc8 30. Bxe7 d4 31. Bg5 d3 32. Kg3 Qg1+ 33. Kh4 Qd4 34. Bh6
+    h6 [h7h6] → -0.40
+        line: 28... h6 29. Nxe7+ Kf7 30. Bf6 h5 31. Bg5 Bh6 32. Bxh6 Kxe7 33. Qc2 Kd7 34. a4
+    Bf8 [g7f8] → -0.45
+        line: 28... Bf8 29. Nxe7+ Bxe7 30. Bxe7 h5 31. Qc2 Kh7 32. Bf6 Bd7 33. e6 Qf4+ 34. Kg2
+    Bxg4 [e6g4] → -6.32 (captures pawn)
+        line: 28... Bxg4 29. Nxe7+ Kf8 30. hxg4 h6 31. Nxg6+ Kf7 32. Qf4+ Qxf4+ 33. Nxf4 hxg5 34. Nxd5
+    Qxh3+ [f1h3] → -8.15 (captures pawn, check)
+        line: 28... Qxh3+ 29. Kxh3 Bxc8 30. a4 Bd7 31. b5 h5 32. Kg3 Bxg4 33. Qa2
+    Qg2+ [f1g2] → -8.43 (check)
+        line: 28... Qg2+ 29. Qxg2
+    Qg1+ [f1g1] → -8.54 (check)
+        line: 28... Qg1+ 29. Kxg1 Bxc8 30. Bxe7 Bf8 31. Bd8 b5 32. a4 bxa4 33. b5
+    Qh1+ [f1h1] → -8.67 (check)
+        line: 28... Qh1+ 29. Kxh1 Bxc8 30. Bxe7 Ba6 31. a4 Bc4 32. Kh2 Bb3 33. Qf2 Bxa4 34. e6
+    Qf4+ [f1f4] → -8.82 (check)
+        line: 28... Qf4+ 29. Bxf4 Bxc8 30. Qc1 Bb7 31. a4 e6 32. b5 Bf8 33. Bh6 Bxh6 34. Qxh6
+
+
+=== LEVEL 379 ===
+Lichess puzzle D7Hbn, rating 2368, themes: crushing endgame quietMove short
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 1k3q2/1pp2p1p/2b5/8/2P5/pP2QP2/Pr2B1PP/K2R4 w - - 4 26
+Setup move: 26. Rd2  [d1d2]
+
+PUZZLE START (Black to move): 1k3q2/1pp2p1p/2b5/8/2P5/pP2QP2/Pr1RB1PP/K7 b - - 5 26
+  White: Ka1 Qe3 Rd2 Be2 c4 b3 f3 a2 g2 h2
+  Black: Kb8 Qf8 Rb2 Bc6 b7 c7 f7 h7 a3
+  Material: White 23, Black 22 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 26... Qh8 27. Qd4 Qxd4
+
+--- ply 1: SOLVER (Black) plays Qh8 [f8h8] ---
+  Material after: White 23, Black 22
+  Threat (what Black would play if White passed): 27... Rxd2+ 28. Qd4 Qxd4+ 29. Kb1 Qb2# → solver mates in 3
+  Engine scores for Black's options here (31 legal; solver's point of view, best first, then other checks/captures):
+    Qh8 [f8h8] → +7.00 (SOLUTION)
+        line: 26... Qh8 27. Qd4 Qxd4 28. Rxd4 Rxe2 29. Rd8+ Ka7 30. Kb1 Rxg2 31. h3 b6
+    Rxd2 [b2d2] → +0.36 (captures rook)
+        line: 26... Rxd2 27. Qxd2 Qg7+ 28. Kb1 b6 29. g3 Bd7 30. g4 h5 31. Kc2 Qa1 32. Kd3
+    Bd7 [c6d7] → +0.26
+        line: 26... Bd7 27. Rxb2 Qg7 28. Qd2 axb2+ 29. Qxb2 Qxg2 30. Bd1 Qg5 31. a4 Qf4 32. Bc2
+    Qg8 [f8g8] → +0.07
+        line: 26... Qg8 27. Rxb2 axb2+ 28. Kxb2 Qxg2 29. h4 Qh2 30. Qe7 b6 31. Kc3 Qf2 32. b4
+    h6 [h7h6] → +0.06
+        line: 26... h6 27. Rxb2
+    b6 [b7b6] → +0.03
+        line: 26... b6 27. Rxb2 Qg7 28. Qc1 axb2+ 29. Qxb2 Qxg2 30. Bd1 Qg1 31. Qe2 h5 32. a4
+    Bxf3 [c6f3] → -5.21 (captures pawn)
+        line: 26... Bxf3 27. Bxf3 Qh8 28. Qd4 Qxd4 29. Rxd4 c5 30. Rd1 Kc7 31. b4 b5 32. Rc1
+    Rxa2+ [b2a2] → -7.87 (captures pawn, check)
+        line: 26... Rxa2+ 27. Kxa2 Qh8 28. Qd4 Qxd4 29. Rxd4 h5 30. Rd1 h4 31. Kxa3 Bd7
+    Rxb3 [b2b3] → -8.00 (captures pawn)
+        line: 26... Rxb3 27. axb3 Qg7+ 28. Qd4 Qxd4+ 29. Rxd4 b6 30. Rd8+ Kb7 31. Ka2 f6 32. Rd1
+    Rb1+ [b2b1] → -8.15 (check)
+        line: 26... Rb1+ 27. Kxb1 b6 28. Qc3 Qc5 29. Bd3 Ka7 30. Kc2 h6 31. Qa1
+
+--- ply 2: OPPONENT (White) plays Qd4 [e3d4] ---
+  After it, the queen on d4 now attacks: queen h8 (undefended), rook b2 (defended); can be captured by queen h8; defended by rook d2
+  Material after: White 23, Black 22
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Qd4 [e3d4] → +7.01 (SOLUTION)
+        line: 27. Qd4 Qxd4 28. Rxd4 Rxe2 29. Kb1 Kc8 30. Kc1 Rxa2 31. b4 b5 32. cxb5 Bxb5
+    Rd4 [d2d4] → +7.92
+        line: 27. Rd4 Rxe2 28. Qxe2 Qxd4+ 29. Kb1 Bd7 30. g4 Qc3 31. h4 f6 32. Qc2 Qxf3
+    Rd8+ [d2d8] → +20.64 (check)
+        line: 27. Rd8+ Qxd8 28. f4 Rd2 29. Kb1 Be4+ 30. Qd3 Bxd3+ 31. Kc1 Rc2+ 32. Kb1 Rxe2+
+    Qe5 [e3e5] → solver mates in 5
+        line: 27. Qe5 Qxe5 28. Rd8+ Ka7 29. Ra8+ Kxa8 30. f4 Rxe2+ 31. fxe5 Re1#
+    Qe8+ [e3e8] → solver mates in 4 (check)
+        line: 27. Qe8+ Bxe8 28. Rd8+ Ka7 29. Rxe8 Rc2+ 30. Rxh8 Rc1#
+
+--- ply 3: SOLVER (Black) plays Qxd4 [h8d4] ---
+  captures queen on d4
+  After it, the queen on d4 now attacks: pawn c4 (defended), rook d2 (undefended); can be captured by rook d2; defended by nothing
+  Material after: White 14, Black 22
+  Threat (what Black would play if White passed): 28... Rxd2+ 29. Kb1 Qb2# → solver mates in 2
+  Engine scores for Black's options here (29 legal; solver's point of view, best first, then other checks/captures):
+    Qxd4 [h8d4] → +7.07 (SOLUTION, captures queen)
+        line: 27... Qxd4 28. Rxd4 Rxe2 29. Rd8+ Ka7 30. Kb1 Rb2+ 31. Kc1 Rxa2 32. Rd3 Rxg2 33. Kb1
+    Qg8 [h8g8] → 0.00
+        line: 27... Qg8 28. Rxb2 axb2+ 29. Kxb2 Qxg2 30. Qd8+ Ka7 31. Qe7 Qxh2 32. Qa3+ Kb8 33. Qf8+
+    Qe8 [h8e8] → -0.11
+        line: 27... Qe8 28. Rxb2 axb2+ 29. Qxb2 Qe3 30. a4 Qg1+ 31. Ka2 Qxg2 32. Bd1 Bxf3 33. Qxg2
+    Qf8 [h8f8] → -1.92
+        line: 27... Qf8 28. Rxb2 axb2+ 29. Kxb2 Qe7 30. Bd1 b6 31. a4 Kb7 32. Kc2 h5 33. g3
+    Qc8 [h8c8] → -2.51
+        line: 27... Qc8 28. Rxb2 axb2+ 29. Kxb2 Qg8 30. g3 Qe8 31. Bd1 Qe1 32. Kc2 b6 33. Qd8+
+    f6 [f7f6] → -2.63
+        line: 27... f6 28. Rxb2 axb2+ 29. Kxb2 h5 30. g3 Qe8 31. Bd1 f5 32. a4 Qe1 33. Qd8+
+    Rxd2 [b2d2] → -6.73 (captures rook)
+        line: 27... Rxd2 28. Qxh8+ Ka7 29. Qf8 Rxe2 30. Qxa3+ Kb8 31. Qf8+ Be8 32. g4 b6 33. h4
+    Rxa2+ [b2a2] → -8.10 (captures pawn, check)
+        line: 27... Rxa2+ 28. Kxa2 Qxd4 29. Rxd4 b6 30. Bd3 Bb7 31. Bxh7 c5 32. Rd2 Kc7 33. Kxa3
+    Rb1+ [b2b1] → -8.26 (check)
+        line: 27... Rb1+ 28. Kxb1 Qxd4 29. Rxd4 b6 30. Kc2 h6 31. h4 f6 32. Rd8+ Ka7
+    Bxf3 [c6f3] → -10.77 (captures pawn)
+        line: 27... Bxf3 28. Qxh8+ Ka7 29. Qd4+ Kb8 30. Qd8+ Ka7 31. Bxf3 Rxd2 32. Qxd2 f5 33. Qd5
+    Rxb3 [b2b3] → -15.61 (captures pawn)
+        line: 27... Rxb3 28. Qxh8+ Ka7 29. axb3 b5 30. cxb5 Bxb5 31. Qc8 Bxe2 32. Qxc7+ Ka6 33. Qd6+
+
+
+=== LEVEL 380 ===
+Lichess puzzle BPdRm, rating 2419, themes: crushing middlegame short
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): r1bqr1k1/1ppp2b1/5pQ1/4B3/2P4N/P3P3/5PPP/R4RK1 b - - 0 19
+Setup move: 19... fxe5  [f6e5] (captures bishop)
+
+PUZZLE START (White to move): r1bqr1k1/1ppp2b1/6Q1/4p3/2P4N/P3P3/5PPP/R4RK1 w - - 0 20
+  White: Kg1 Qg6 Ra1 Rf1 Nh4 c4 a3 e3 f2 g2 h2
+  Black: Kg8 Qd8 Ra8 Re8 Bc8 Bg7 b7 c7 d7 e5
+  Material: White 28, Black 29 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 20. Nf5 Re7 21. Qg5
+
+--- ply 1: SOLVER (White) plays Nf5 [h4f5] ---
+  After it, the knight on f5 now attacks: bishop g7 (defended)
+  Material after: White 28, Black 29
+  Threat (what White would play if Black passed): 20. Qxg7# → solver mates in 1
+  Engine scores for White's options here (40 legal; solver's point of view, best first, then other checks/captures):
+    Nf5 [h4f5] → +6.74 (SOLUTION)
+        line: 20. Nf5 Qf6 21. Qxe8+ Bf8 22. Ng3 d6 23. Qb5 Qe6 24. Qb4
+    Qh5 [g6h5] → -2.91
+        line: 20. Qh5 Ra6 21. Nf5 d6 22. Nxg7 Kxg7 23. f4 Rh8 24. Qf3 Qe8 25. h3 Qh5
+    f4 [f2f4] → -3.19
+        line: 20. f4 Ra6 21. Qg3 d5 22. cxd5 exf4 23. exf4 Qxd5 24. h3 c5 25. Rad1 Qf7
+    Rab1 [a1b1] → -3.46
+        line: 20. Rab1 Ra6 21. Qe4 Ra5 22. Nf5 d5 23. cxd5 Qxd5
+    Rfc1 [f1c1] → -3.52
+        line: 20. Rfc1 Re6 21. Qe4 d6 22. Nf5 Qd7 23. c5
+    Qe4 [g6e4] → -3.75
+        line: 20. Qe4 Ra5 21. Nf5 d5 22. cxd5
+    Qxg7+ [g6g7] → -7.38 (captures bishop, check)
+        line: 20. Qxg7+ Kxg7 21. Nf5+ Kh8 22. e4 d5 23. c5 Bxf5 24. exf5 Kg8 25. f4 e4
+    Qxe8+ [g6e8] → -7.83 (captures rook, check)
+        line: 20. Qxe8+ Qxe8 21. Nf5 Bf8 22. f4 d6 23. fxe5 Qxe5 24. Ra2 Bxf5 25. Raf2 Qxe3
+    Qh7+ [g6h7] → -9.15 (check)
+        line: 20. Qh7+ Kxh7 21. Nf5 Rg8 22. f4 d5 23. Nxg7 Rxg7 24. Ra2 dxc4 25. f5 Qg5
+    Qf7+ [g6f7] → -9.20 (check)
+        line: 20. Qf7+ Kxf7 21. Nf5 Bh8 22. Ng3 Re6 23. Rad1 d6 24. f4 e4 25. Rd5 c5
+    Qe6+ [g6e6] → -9.92 (check)
+        line: 20. Qe6+ Rxe6 21. Nf5 Qg5 22. Nxg7 Qxg7 23. f3 b6 24. Rf2 Qh6 25. a4 c5
+  Playing a later solution move now instead:
+    Qg5 [g6g5] → -10.19
+        line: 20. Qg5 Qxg5 21. g3 Re6 22. f3 Qf6 23. Rae1 c6 24. f4
+
+--- ply 2: OPPONENT (Black) plays Re7 [e8e7] ---
+  After it, the rook on e7 can be captured by knight f5; defended by queen d8
+  Material after: White 28, Black 29
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    Re7 [e8e7] → +6.57 (SOLUTION)
+        line: 20... Re7 21. Qg5 d6 22. Nxe7+ Kf8 23. Ng6+ Ke8 24. Qh5 Qf6 25. f4 e4 26. f5
+    Qf6 [d8f6] → +6.80
+        line: 20... Qf6 21. Qxe8+ Bf8 22. Ng3 b6 23. Rad1 d6 24. f4 Qe6 25. Qc6 exf4 26. Qxa8
+    Qe7 [d8e7] → +8.13
+        line: 20... Qe7 21. Nxe7+ Rxe7 22. Qg5 Rf7 23. f4 exf4 24. Rae1 d6 25. Rxf4 Rxf4 26. exf4
+    Qg5 [d8g5] → +12.59
+        line: 20... Qg5 21. Qxg5 Re7 22. Nxe7+ Kf8 23. f4 e4 24. f5 Ra5 25. Nxc8 Re5 26. Qd8+
+    e4 [e5e4] → solver mates in 1 (ALSO MATES — the app accepts any mate, never call it wrong)
+        line: 20... e4 21. Qxg7#
+
+--- ply 3: SOLVER (White) plays Qg5 [g6g5] ---
+  After it, the queen on g5 now attacks: rook e7 (defended), bishop g7 (defended)
+  Material after: White 28, Black 29
+  Threat (what White would play if Black passed): 21. Nxg7 Kf7 22. f4 e4 23. Nf5 d6 24. Qh5+ Ke6 25. Nxe7 Qxe7 26. Qg6+ Kd7 → +7.89
+  Engine scores for White's options here (41 legal; solver's point of view, best first, then other checks/captures):
+    Qg5 [g6g5] → +6.86 (SOLUTION)
+        line: 21. Qg5 Ra6 22. Qxe7 Qxe7 23. Nxe7+ Kf7 24. Nxc8 b6 25. Rfb1 Bf8 26. a4
+    Nxe7+ [f5e7] → 0.00 (captures rook, check)
+        line: 21. Nxe7+ Qxe7 22. c5 Ra6 23. Qg4 Qe6 24. Qe4 Qg6 25. Qc4+ Qe6
+    f4 [f2f4] → 0.00
+        line: 21. f4 d6 22. Nxe7+ Qxe7 23. fxe5 Bd7 24. Rab1 Be8 25. Qf5 Bd7 26. Qg6
+    Rab1 [a1b1] → -0.04
+        line: 21. Rab1 Ra6 22. Qg5 Rf6 23. c5 Qf8 24. Nxe7+ Qxe7 25. f4 exf4 26. exf4
+    e4 [e3e4] → -0.08
+        line: 21. e4 d6 22. Nh6+ Kh8 23. Nf7+ Rxf7 24. Qxf7 b6 25. a4 Qd7 26. Qh5+ Kg8
+    Nh6+ [f5h6] → -0.12 (check)
+        line: 21. Nh6+ Kh8 22. Nf7+ Rxf7 23. Qxf7 b6 24. Rad1 d6 25. f4 Bg4 26. Rd2 Qe8
+    Nxg7 [f5g7] → -4.08 (captures bishop)
+        line: 21. Nxg7 Rxg7 22. Qd3 Ra5 23. f4 d6 24. Qb3 Rc5 25. Rf2 exf4 26. Raf1 Qg5
+    Qxg7+ [g6g7] → -7.46 (captures bishop, check)
+        line: 21. Qxg7+ Rxg7 22. Nxg7 Kxg7 23. Rad1 Qf6 24. h4 Kf7 25. h5 Qh8 26. f4 e4
+    Qh7+ [g6h7] → -8.95 (check)
+        line: 21. Qh7+ Kxh7 22. f4 d5 23. fxe5 Bxf5 24. Rxf5 d4 25. Rd1 Kg8 26. Rxd4 Qe8
+    Qe8+ [g6e8] → -9.09 (check)
+        line: 21. Qe8+ Qxe8 22. f4 exf4 23. Rae1 Rf7 24. Nxg7 Kxg7 25. Re2 fxe3 26. Ree1 Rxf1+
+    Qe6+ [g6e6] → -9.11 (check)
+        line: 21. Qe6+ dxe6 22. Rad1 Rd7 23. Rxd7 Qxd7 24. Nxg7 Kxg7 25. e4 Kg8 26. f4 Rxa3
+    Qf7+ [g6f7] → -9.72 (check)
+        line: 21. Qf7+ Rxf7 22. Nxg7 Rxg7 23. f4 b6 24. Rf3 exf4 25. Raf1 Qe7 26. e4 Bb7
+
+
+=== LEVEL 381 ===
+Lichess puzzle m0JnB, rating 2355, themes: advantage clearance long opening
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): r3kb1r/1ppb2pp/p1np1p2/4p3/1PB1P1q1/3P1N2/P1PB1PPP/R2QK2R b KQkq - 1 11
+Setup move: 11... Be6  [d7e6]
+
+PUZZLE START (White to move): r3kb1r/1pp3pp/p1npbp2/4p3/1PB1P1q1/3P1N2/P1PB1PPP/R2QK2R w KQkq - 2 12
+  White: Ke1 Qd1 Ra1 Rh1 Bc4 Bd2 Nf3 b4 e4 d3 a2 c2 f2 g2 h2
+  Black: Ke8 Qg4 Ra8 Rh8 Bf8 Be6 Nc6 b7 c7 g7 h7 a6 d6 f6 e5
+  Material: White 36, Black 36 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 12. h3 Qxg2 13. Rh2 Qg6 14. Bxe6
+
+--- ply 1: SOLVER (White) plays h3 [h2h3] ---
+  After it, the pawn on h3 now attacks: queen g4 (defended); can be captured by queen g4; defended by pawn g2, rook h1
+  Material after: White 36, Black 36
+  Threat (what White would play if Black passed): 12. hxg4 Bxg4 13. c3 Be7 14. Bb3 a5 15. bxa5 Bxf3 16. Qxf3 g5 17. Qd1 → +9.96
+  Engine scores for White's options here (34 legal; solver's point of view, best first, then other checks/captures):
+    h3 [h2h3] → +7.02 (SOLUTION)
+        line: 12. h3 Qxg2 13. Rh2 Qg6 14. Bxe6 Nd4 15. Nxd4 Qg1+ 16. Ke2 Qxd1+ 17. Kxd1 Ke7
+    Bxe6 [c4e6] → +0.06 (captures bishop)
+        line: 12. Bxe6 Qxe6 13. c4 Be7 14. O-O f5 15. Re1 O-O 16. a4 Rae8 17. Qe2 Nd8
+    Bd5 [c4d5] → -0.43
+        line: 12. Bd5 Bxd5 13. exd5 Ne7 14. O-O Nxd5 15. c4 Ne7 16. Re1 d5 17. cxd5 Nxd5
+    Nh4 [f3h4] → -0.50
+        line: 12. Nh4 Qxd1+ 13. Kxd1 Bxc4 14. dxc4 g6 15. g3 b5 16. cxb5 axb5 17. c3 Kd7
+    Bb3 [c4b3] → -0.54
+        line: 12. Bb3 Bxb3 13. axb3 Qxg2 14. Rg1 Qh3 15. b5 Ne7 16. d4 g5 17. Rg3 Qd7
+    b5 [b4b5] → -0.78
+        line: 12. b5 axb5 13. Bxe6 Qxe6 14. Qb1 d5 15. Qxb5 dxe4 16. dxe4 Kf7 17. a4 b6
+    Nxe5 [f3e5] → -5.71 (captures pawn)
+        line: 12. Nxe5 dxe5 13. Qxg4 Bxg4 14. c3 Bh5 15. a4 a5 16. b5 Nb8 17. Be6 Nd7
+    Bxa6 [c4a6] → -6.05 (captures pawn)
+        line: 12. Bxa6 bxa6 13. O-O Be7 14. h3 Qg6 15. Nh4 Qf7 16. a4 O-O 17. f4 Rfb8
+
+--- ply 2: OPPONENT (Black) plays Qxg2 [g4g2] ---
+  captures pawn on g2
+  After it, the queen on g2 now attacks: knight f3 (defended), pawn h3 (defended), pawn f2 (defended), rook h1 (undefended)
+  Material after: White 35, Black 36
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    Qxg2 [g4g2] → +6.92 (SOLUTION, captures pawn)
+        line: 12... Qxg2 13. Rh2 Qg6 14. Bxe6 Nd4 15. Nxd4 Qg1+ 16. Ke2 Qxd1+ 17. Rxd1 Ke7 18. Bb3
+    Qxe4+ [g4e4] → +7.11 (captures pawn, check)
+        line: 12... Qxe4+ 13. dxe4 Bxc4 14. a3 a5 15. b5 Bxb5 16. Be3 d5 17. exd5 Ne7 18. c4
+    d5 [d6d5] → +7.69
+        line: 12... d5 13. hxg4 dxc4 14. Nh4 Nxb4 15. a3 Nc6 16. O-O O-O-O
+    Qg6 [g4g6] → +8.35
+        line: 12... Qg6 13. Bxe6 Kd8 14. O-O Qe8 15. Bd5 g5 16. Bxc6 Qxc6 17. c4 h5 18. Ne1
+    Qh5 [g4h5] → +8.37
+        line: 12... Qh5 13. Bxe6 Kd8 14. Bd5 Qe8 15. Bxc6 Qxc6 16. c4 g5 17. Ng1 f5 18. Ne2
+
+--- ply 3: SOLVER (White) plays Rh2 [h1h2] ---
+  After it, the rook on h2 now attacks: queen g2 (undefended); can be captured by queen g2; defended by knight f3
+  Material after: White 35, Black 36
+  Threat (what White would play if Black passed): 13. Rxg2 Bxh3 14. Rg3 Bd7 15. Nh2 a5 16. d4 exd4 → +9.39
+  Engine scores for White's options here (32 legal; solver's point of view, best first, then other checks/captures):
+    Rh2 [h1h2] → +6.82 (SOLUTION)
+        line: 13. Rh2 Qg6 14. Bxe6 Nd4 15. Nxd4 Qg1+ 16. Ke2 Qxd1+ 17. Kxd1 exd4 18. a3 g6
+    Rg1 [h1g1] → 0.00
+        line: 13. Rg1 Qxh3 14. Rg3 Qh1+ 15. Rg1 Qh3
+    Bxe6 [c4e6] → -2.99 (captures bishop)
+        line: 13. Bxe6 Qxh1+ 14. Ke2 Qxd1+ 15. Rxd1 g6 16. c3 Nd8 17. Bb3 Kd7 18. h4 c6
+    Rf1 [h1f1] → -4.12
+        line: 13. Rf1 Bxc4 14. dxc4 Qxh3 15. Qe2 g5 16. b5 Ne7 17. Ng1 Qe6 18. a4 h5
+    Ke2 [e1e2] → -4.90
+        line: 13. Ke2 Bxc4 14. dxc4 Qg6 15. Ke3 Be7 16. Qe2 f5 17. Rag1 Qh5 18. Kd3 O-O
+    a3 [a2a3] → -8.05
+        line: 13. a3 Qxh1+ 14. Ke2 Qxd1+ 15. Kxd1 Nd8 16. Be1 c6
+    Bxa6 [c4a6] → -9.84 (captures pawn)
+        line: 13. Bxa6 Qxh1+ 14. Ke2 Qxd1+ 15. Kxd1 bxa6 16. Ke1 Ne7 17. c4 Nc8 18. d4 Bxh3
+    Nxe5 [f3e5] → -9.89 (captures pawn)
+        line: 13. Nxe5 Qxh1+ 14. Ke2 Nd4+ 15. Ke3 Qxd1 16. Rxd1 Nxc2+ 17. Ke2 Nd4+ 18. Kf1 dxe5
+
+--- ply 4: OPPONENT (Black) plays Qg6 [g2g6] ---
+  After it, the queen on g6 now attacks: pawn e4 (defended)
+  Material after: White 35, Black 36
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    d5 [d6d5] → +6.56
+        line: 13... d5 14. Rxg2 dxc4 15. Rg3 cxd3 16. cxd3 O-O-O 17. Ng1 Bxb4 18. a3
+    Qxh3 [g2h3] → +6.59 (captures pawn)
+        line: 13... Qxh3 14. Rxh3 Bxh3 15. Nh4
+    Qg6 [g2g6] → +6.92 (SOLUTION)
+        line: 13... Qg6 14. Bxe6 a5 15. b5 Nd4 16. Nxd4 Qg1+ 17. Ke2 Qxd1+ 18. Kxd1 exd4 19. Rh1
+    Bxc4 [e6c4] → +7.18 (captures bishop)
+        line: 13... Bxc4 14. Rxg2 Bf7 15. Rg3 d5 16. exd5 Bxd5 17. c4 Be6 18. b5 Nb4 19. Bxb4
+    Qxh2 [g2h2] → +7.29 (captures rook)
+        line: 13... Qxh2 14. Nxh2 Bxc4 15. dxc4 h5 16. c3 g5 17. Be3 f5 18. exf5 O-O-O 19. f6
+
+--- ply 5: SOLVER (White) plays Bxe6 [c4e6] ---
+  captures bishop on e6
+  Material after: White 35, Black 33
+  Threat (what White would play if Black passed): 14. Kf1 Kd8 15. c3 a5 16. a4 axb4 17. cxb4 → +7.46
+  Engine scores for White's options here (31 legal; solver's point of view, best first, then other checks/captures):
+    Bxe6 [c4e6] → +6.80 (SOLUTION, captures bishop)
+        line: 14. Bxe6 Nd4 15. Nxd4 Qg1+ 16. Ke2 Qxd1+ 17. Rxd1 exd4 18. Rhh1 Ke7 19. Bg4 Kf7
+    Bb3 [c4b3] → -2.66
+        line: 14. Bb3 f5 15. Rh1 Bxb3 16. axb3 fxe4 17. Rg1 Qf5 18. b5 Nd8 19. dxe4 Qxe4+
+    Qe2 [d1e2] → -3.06
+        line: 14. Qe2 Bxc4 15. dxc4 f5 16. exf5 Qxf5 17. Rg2 g6 18. O-O-O Qxh3 19. Rg3 Qf5
+    b5 [b4b5] → -3.12
+        line: 14. b5 Nd8 15. Bxe6 Nxe6 16. Qb1 Be7 17. bxa6 bxa6 18. Qb3 f5 19. Qa4+ Kf7
+    Bd5 [c4d5] → -4.22
+        line: 14. Bd5 Bxd5 15. exd5 Ne7 16. Kf1 Nxd5 17. Nh4 Qf7 18. a4 Ne7 19. f4 g6
+    h4 [h3h4] → -5.06
+        line: 14. h4 Bxc4 15. h5 Qf7 16. dxc4 Qxc4 17. Qe2 d5 18. Qxc4 dxc4 19. Ke2 Bxb4
+    Bxa6 [c4a6] → -7.68 (captures pawn)
+        line: 14. Bxa6 bxa6 15. Rh1 Qf7 16. c4 Be7 17. Rb1 Rf8 18. b5 Nd8 19. bxa6 Bd7
+    Nxe5 [f3e5] → -8.50 (captures pawn)
+        line: 14. Nxe5 dxe5 15. Kf1 Bxc4 16. dxc4 Qxe4 17. Qg4 Qxc2 18. Rg2 Qxd2 19. Qe6+ Ne7
+
+
+=== LEVEL 382 ===
+Lichess puzzle 7Ucpk, rating 2391, themes: advantage deflection middlegame pin short
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 3r2k1/p1p2pp1/2r5/4P2p/QPq5/P1B1P2P/2K2P2/5R1R w - - 4 26
+Setup move: 26. Qb3  [a4b3]
+
+PUZZLE START (Black to move): 3r2k1/p1p2pp1/2r5/4P2p/1Pq5/PQB1P2P/2K2P2/5R1R b - - 5 26
+  White: Kc2 Qb3 Rf1 Rh1 Bc3 e5 b4 a3 e3 h3 f2
+  Black: Kg8 Qc4 Rd8 Rc6 a7 c7 f7 g7 h5
+  Material: White 28, Black 24 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 26... Rd2+ 27. Kxd2 Qxb3
+
+--- ply 1: SOLVER (Black) plays Rd2+ [d8d2] ---
+  gives check
+  After it, the rook on d2 now attacks: king c2, pawn f2 (defended); can be captured by bishop c3, king c2; defended by nothing
+  Material after: White 28, Black 24
+  White's legal replies: Kxd2, Kc1, Kb1
+  Engine scores for Black's options here (46 legal; solver's point of view, best first, then other checks/captures):
+    Rd2+ [d8d2] → +7.41 (SOLUTION, check)
+        line: 26... Rd2+ 27. Kxd2 Qxb3 28. Rc1 Rxc3 29. Rxc3 Qa2+ 30. Ke1 Qb1+ 31. Ke2
+    Qe4+ [c4e4] → -0.37 (check)
+        line: 26... Qe4+ 27. Kb2 Rd3 28. Rc1 Rdxc3 29. Rxc3 Qxh1 30. Rxc6 Qxc6 31. Qd1 g6 32. h4
+    Qb5 [c4b5] → -5.53
+        line: 26... Qb5 27. Rc1 Qxe5 28. Kb2 Rxc3 29. Rxc3 Rd2+ 30. Kc1 Qe4 31. Rd1
+    Qe2+ [c4e2] → -5.55 (check)
+        line: 26... Qe2+ 27. Kb1 Rd3 28. Rc1 Qxf2 29. b5 Qf5 30. Ka1 Rc5 31. Qb4 Rxe5 32. Rhf1
+    Qh4 [c4h4] → -6.16
+        line: 26... Qh4 27. Rd1 Qxf2+ 28. Kb1 Rxd1+ 29. Rxd1 Rg6 30. Qc2 Qxe3 31. Rd3 Qb6 32. Rd8+
+    a6 [a7a6] → -6.28
+        line: 26... a6 27. Qxc4
+    Qd3+ [c4d3] → -6.79 (check)
+        line: 26... Qd3+ 27. Kb2 Qf5 28. Rd1 Qxf2+ 29. Qc2 Rxd1 30. Rxd1 Qxc2+ 31. Kxc2 Kf8 32. a4
+    Qxb3+ [c4b3] → -7.22 (captures queen, check)
+        line: 26... Qxb3+ 27. Kxb3 Rd3 28. Rc1 a6 29. Rhe1 g6 30. Rc2 Kg7 31. Rec1 Kh6 32. Kb2
+    Qxc3+ [c4c3] → -7.96 (captures bishop, check)
+        line: 26... Qxc3+ 27. Qxc3 Rxc3+ 28. Kxc3 Rd5 29. Kb3 Rd3+ 30. Ka4 Rc3 31. Kb5 Rxa3
+    Qxf1 [c4f1] → -9.21 (captures rook)
+        line: 26... Qxf1 27. Rxf1 Rg6 28. e4 c5 29. b5 Rb6 30. a4 Rg6 31. Qa3 Rg2
+    Qxb4 [c4b4] → -10.86 (captures pawn)
+        line: 26... Qxb4 27. axb4 Rb8 28. Rfg1 g6 29. e6 Kf8 30. exf7 a6 31. Rd1 a5 32. b5
+
+--- ply 2: OPPONENT (White) plays Kxd2 [c2d2] ---
+  captures rook on d2
+  Material after: White 28, Black 19
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Kxd2 [c2d2] → +7.33 (SOLUTION, captures rook)
+        line: 27. Kxd2 Qxb3 28. Rc1 Rxc3 29. Rxc3 Qd5+ 30. Kc1 Qxh1+ 31. Kd2 Qd5+ 32. Ke1 Qxe5
+    Kc1 [c2c1] → solver mates in 8
+        line: 27. Kc1 Qxb3 28. Kxd2 Qxc3+ 29. Ke2 Qc2+ 30. Kf3 Qf5+ 31. Kg2 Rg6+ 32. Kh2 Qxe5+
+    Kb1 [c2b1] → solver mates in 2
+        line: 27. Kb1 Qxb3+ 28. Ka1 Ra2#
+
+--- ply 3: SOLVER (Black) plays Qxb3 [c4b3] ---
+  captures queen on b3
+  After it, the queen on b3 now attacks: pawn b4 (defended), pawn a3 (undefended), bishop c3 (defended)
+  Material after: White 19, Black 19
+  Threat (what Black would play if White passed): 28... Qxc3+ 29. Ke2 Qc2+ 30. Kf3 Qf5+ 31. Kg2 Rg6+ 32. Kh2 Qxe5+ 33. f4 Qb2+ 34. Rf2 → solver mates in 7
+  Engine scores for Black's options here (34 legal; solver's point of view, best first, then other checks/captures):
+    Qxb3 [c4b3] → +7.59 (SOLUTION, captures queen)
+        line: 27... Qxb3 28. Rc1 Rxc3 29. Rxc3 Qd5+ 30. Ke2 Qxh1 31. Rxc7 Qxh3 32. Rc6 Qh4 33. f3
+    Rd6+ [c6d6] → -5.94 (check)
+        line: 27... Rd6+ 28. Kc2 Rd2+ 29. Kxd2 Qxb3 30. Rc1 Qd5+ 31. Ke2 Qe6 32. Bd2 Qa6+ 33. Ke1
+    Qb5 [c4b5] → -8.51
+        line: 27... Qb5 28. Bd4 Rc4 29. Rc1 Rxd4+ 30. exd4
+    Qh4 [c4h4] → -8.56
+        line: 27... Qh4 28. Qd5 Ra6 29. Bd4 Rxa3 30. Qc4 a5
+    a6 [a7a6] → -8.59
+        line: 27... a6 28. Qxc4 Rxc4 29. Ba1 Rc6 30. a4 f5 31. Rfg1
+    Qe6 [c4e6] → -8.60
+        line: 27... Qe6 28. Qxe6 Rxe6 29. Ra1
+    Qxc3+ [c4c3] → -9.18 (captures bishop, check)
+        line: 27... Qxc3+ 28. Qxc3 Rxc3 29. Kxc3 Kf8 30. b5 c5 31. Rb1 Ke8 32. Rbd1 f5 33. a4
+    Qxf1 [c4f1] → -12.40 (captures rook)
+        line: 27... Qxf1 28. Rxf1 Re6 29. Qd5 g5 30. Qd8+ Kg7 31. Bd4 h4 32. Qxg5+ Kh7 33. Qh5+
+    Qd5+ [c4d5] → -14.22 (check)
+        line: 27... Qd5+ 28. Qxd5 Rb6 29. Qa8+ Kh7 30. Qxa7 Rc6 31. Rc1 g5 32. Rhg1 Rxc3 33. Rxc3
+    Qxb4 [c4b4] → -14.25 (captures pawn)
+        line: 27... Qxb4 28. axb4 a6 29. Ra1 g5 30. Bd4 Kf8 31. Rag1 Ke8 32. Rxg5 Kf8 33. Rxh5
+    Qd3+ [c4d3] → -14.42 (check)
+        line: 27... Qd3+ 28. Kxd3 Re6 29. Rd1 c6 30. Kc2 a6 31. Rd8+ Kh7 32. Rhd1 g6 33. R1d4
+    Qd4+ [c4d4] → -14.96 (check)
+        line: 27... Qd4+ 28. Bxd4 Re6 29. Rc1 c6 30. b5 Rg6 31. bxc6 Rg2 32. e4 g6 33. Bxa7
+
+
+=== LEVEL 383 ===
+Lichess puzzle 4tMJ5, rating 2387, themes: advantage fork opening short
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): rnb2rk1/p1ppq1pp/5n2/1p4B1/4P3/2P2Q2/P1P2PPP/R3KBNR w KQ - 3 9
+Setup move: 9. Bxb5  [f1b5] (captures pawn)
+
+PUZZLE START (Black to move): rnb2rk1/p1ppq1pp/5n2/1B4B1/4P3/2P2Q2/P1P2PPP/R3K1NR b KQ - 0 9
+  White: Ke1 Qf3 Ra1 Rh1 Bb5 Bg5 Ng1 e4 c3 a2 c2 f2 g2 h2
+  Black: Kg8 Qe7 Ra8 Rf8 Bc8 Nb8 Nf6 a7 c7 d7 g7 h7
+  Material: White 35, Black 33 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 9... Qc5 10. Qd3 Qxg5
+
+--- ply 1: SOLVER (Black) plays Qc5 [e7c5] ---
+  After it, the queen on c5 now attacks: bishop b5 (undefended), bishop g5 (undefended), pawn c3 (defended), pawn f2 (defended)
+  Material after: White 35, Black 33
+  Threat (what Black would play if White passed): 10... Qxg5 11. Qd3 c6 12. Bc4+ d5 13. Nf3 Qh5 14. exd5 cxd5 15. Bb5 a6 16. Ba4 → +5.83
+  Engine scores for Black's options here (33 legal; solver's point of view, best first, then other checks/captures):
+    Qc5 [e7c5] → +2.87 (SOLUTION)
+        line: 9... Qc5 10. Qd3 Qxg5 11. Nf3 Qc5 12. e5 Nh5 13. Qc4+ Qxc4 14. Bxc4+ Kh8 15. O-O-O
+    Ba6 [c8a6] → -0.43
+        line: 9... Ba6 10. Be2 Bxe2 11. Nxe2 Qxe4 12. Qxe4 Nxe4 13. Be3 Nc6 14. O-O Nd6 15. Rfe1
+    Qxe4+ [e7e4] → -0.60 (captures pawn, check)
+        line: 9... Qxe4+ 10. Qxe4 Nxe4 11. Bc4+ Kh8 12. Be3 Bb7 13. f3 Nxc3 14. Ne2 Nxe2 15. Kxe2
+    Bb7 [c8b7] → -0.91
+        line: 9... Bb7 10. Qe3 Qxe4 11. Nf3 Qxc2 12. O-O Qe4 13. Rfe1 Qxe3 14. Rxe3 Bd5 15. h3
+    d5 [d7d5] → -1.08
+        line: 9... d5 10. Bxf6 Rxf6 11. Qe3 dxe4 12. Ne2 Nd7 13. O-O Ba6 14. a4 Bxb5 15. axb5
+    c6 [c7c6] → -1.23
+        line: 9... c6 10. Bd3 Qe5 11. Bd2 d5 12. Qg3 Qe7 13. Ne2 Nxe4 14. Qe3 Qf7 15. O-O
+    Nxe4 [f6e4] → -8.30 (captures pawn)
+        line: 9... Nxe4 10. Bc4+ Kh8 11. Bxe7 Rxf3 12. Nxf3 Bb7 13. Ng5 Nxc3 14. Bb4 Nc6 15. Bxc3
+
+--- ply 2: OPPONENT (White) plays Qd3 [f3d3] ---
+  After it, the queen on d3 now attacks: pawn d7 (defended)
+  Material after: White 35, Black 33
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Qd3 [f3d3] → +3.32 (SOLUTION)
+        line: 10. Qd3 Qxg5 11. Nf3 Qc5 12. e5 Nh5 13. Qc4+ Qxc4 14. Bxc4+ Kh8 15. O-O-O Nc6
+    Bxf6 [g5f6] → +3.51 (captures knight)
+        line: 10. Bxf6 Qxb5 11. e5 gxf6 12. Qg3+ Kh8 13. exf6 Rxf6 14. O-O-O Nc6 15. Qh4 Qe5
+    Rb1 [a1b1] → +4.57
+        line: 10. Rb1 Qxg5 11. Nh3 Qe5 12. O-O Ba6 13. Bd3 Bxd3 14. cxd3 Nc6 15. Rb3 a5
+    Ba4 [b5a4] → +4.91
+        line: 10. Ba4 Qxg5 11. Nh3 Qa5 12. Bb3+ Kh8 13. O-O Bb7 14. Rfe1 Na6 15. Nf4 Qg5
+    a4 [a2a4] → +4.99
+        line: 10. a4 Qxg5 11. Nh3 Qc5 12. O-O a6 13. Bd3 Nc6 14. e5 Qxe5 15. Nf4 Rb8
+
+--- ply 3: SOLVER (Black) plays Qxg5 [c5g5] ---
+  captures bishop on g5
+  After it, the queen on g5 now attacks: bishop b5 (defended), pawn g2 (undefended)
+  Material after: White 32, Black 33
+  Threat (what Black would play if White passed): 11... c6 12. Bc4+ d5 13. Nf3 Qh5 14. Bb3 a5 15. a4 Na6 16. Qd4 Re8 17. O-O → +5.92
+  Engine scores for Black's options here (38 legal; solver's point of view, best first, then other checks/captures):
+    Qxg5 [c5g5] → +3.17 (SOLUTION, captures bishop)
+        line: 10... Qxg5 11. Nf3 Qc5 12. e5 Nh5 13. O-O-O Nc6 14. Qc4+ Qxc4 15. Bxc4+ Kh8 16. Rhe1
+    Ba6 [c8a6] → -1.93
+        line: 10... Ba6 11. Bxa6 Nxa6 12. Bxf6 Rxf6 13. Nf3 Rd6 14. Nd4 Nb4 15. cxb4 Qxd4 16. Qb3+
+    Bb7 [c8b7] → -2.91
+        line: 10... Bb7 11. Bxf6 Rxf6 12. Qc4+ Qxc4 13. Bxc4+ Kf8 14. f3 Rc6 15. Bd5 Rb6 16. Bxb7
+    Kh8 [g8h8] → -3.01
+        line: 10... Kh8 11. Nf3 d6 12. O-O Nbd7 13. Rab1 a6 14. Ba4 Nb6
+    Qe7 [c5e7] → -3.02
+        line: 10... Qe7 11. Ne2 Qxe4 12. Qxe4 Nxe4 13. Bc4+ Kh8 14. Bd5 Nxf2
+    d5 [d7d5] → -3.13
+        line: 10... d5 11. Be3 Qa3 12. exd5 Bf5 13. Qd4 Qb2 14. c4 Qxd4 15. Bxd4 Bxc2 16. Rc1
+    Nxe4 [f6e4] → -4.15 (captures pawn)
+        line: 10... Nxe4 11. Bc4+ Kh8 12. Qxe4 Qxg5 13. Qxa8 Nc6 14. Ne2 Qxg2 15. O-O-O Qg5+ 16. Kb2
+    Qxf2+ [c5f2] → -8.18 (captures pawn, check)
+        line: 10... Qxf2+ 11. Kxf2 Nxe4+ 12. Ke1 Bb7 13. Nf3 Re8 14. Bc4+ Kh8 15. Bf7 Nc5+ 16. Bxe8
+    Qxb5 [c5b5] → -8.57 (captures bishop)
+        line: 10... Qxb5 11. Qxb5 Ba6 12. Qa4 Ng4 13. Nh3 Rf7 14. c4 Ne5 15. f4 Nxc4 16. O-O-O
+    Qxc3+ [c5c3] → -10.01 (captures pawn, check)
+        line: 10... Qxc3+ 11. Qxc3 Ba6 12. Bd3 h6 13. Be3 Bxd3 14. Qxd3 Nc6 15. Qd2 Nxe4 16. Qd5+
+    Qe3+ [c5e3] → -10.14 (check)
+        line: 10... Qe3+ 11. Qxe3 Ng4 12. Qd2 Nc6 13. Nf3 Rb8 14. h3 Nf6 15. Bxf6 Rxb5 16. Bd4
+
+
+=== LEVEL 384 ===
+Lichess puzzle ysDol, rating 2392, themes: crushing endgame short
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): 5rk1/QR2Rppp/8/8/8/5qP1/1r3P1P/6K1 b - - 4 25
+Setup move: 25... Rd8  [f8d8]
+
+PUZZLE START (White to move): 3r2k1/QR2Rppp/8/8/8/5qP1/1r3P1P/6K1 w - - 5 26
+  White: Kg1 Qa7 Rb7 Re7 g3 f2 h2
+  Black: Kg8 Qf3 Rd8 Rb2 f7 g7 h7
+  Material: White 22, Black 22 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 26. Qd4 Qxf2+ 27. Qxf2
+
+--- ply 1: SOLVER (White) plays Qd4 [a7d4] ---
+  After it, the queen on d4 now attacks: rook d8 (undefended), pawn g7 (defended), rook b2 (undefended); can be captured by rook d8; defended by nothing
+  Material after: White 22, Black 22
+  Threat (what White would play if Black passed): 26. Qxd8# → solver mates in 1
+  Engine scores for White's options here (34 legal; solver's point of view, best first, then other checks/captures):
+    Qd4 [a7d4] → +7.04 (SOLUTION)
+        line: 26. Qd4 Qxf2+ 27. Qxf2 Rxf2 28. Kxf2 h5 29. Re2 Rd6 30. Rb8+ Kh7 31. Kg2 Re6
+    Red7 [e7d7] → 0.00
+        line: 26. Red7 Rc8 27. Rdc7 Re8 28. Re7 Qd1+ 29. Kg2 Qd5+ 30. Kg1
+    Re1 [e7e1] → -7.85
+        line: 26. Re1 Qxb7 27. Qa5 Rf8 28. Qf5 Qb5 29. Qxb5 Rxb5 30. Re7 Rb2 31. Rd7 Rb1+
+    Rb8 [b7b8] → -8.32
+        line: 26. Rb8 Rdxb8 27. Re1 Rb1 28. Qe7 Qc3 29. Kf1 Rxe1+ 30. Qxe1 Qd3+ 31. Kg2 Qd5+
+    Re8+ [e7e8] → solver gets mated in 5 (check)
+        line: 26. Re8+ Rxe8 27. Rb8 Rexb8 28. Qxf7+ Kxf7 29. h3 Qxf2+ 30. Kh1 Qh2#
+    h4 [h2h4] → solver gets mated in 3
+        line: 26. h4 Rd1+ 27. Re1 Rxe1+ 28. Kh2 Rh1#
+    Rxb2 [b7b2] → solver gets mated in 2 (captures rook)
+        line: 26. Rxb2 Rd1+ 27. Re1 Rxe1#
+    Rxf7 [e7f7] → solver gets mated in 1 (captures pawn)
+        line: 26. Rxf7 Rd1#
+
+--- ply 2: OPPONENT (Black) plays Qxf2+ [f3f2] ---
+  captures pawn on f2; gives check
+  After it, the queen on f2 now attacks: queen d4 (undefended), pawn g3 (defended), pawn h2 (defended), king g1; can be captured by queen d4, king g1; defended by rook b2
+  Material after: White 21, Black 22
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    Qxf2+ [f3f2] → +7.53 (SOLUTION, captures pawn, check)
+        line: 26... Qxf2+ 27. Qxf2 Rxf2 28. Kxf2 Rf8 29. Ke3 h6 30. Ke4 Kh7 31. Rxf7 Rxf7 32. Rxf7
+    Rc8 [d8c8] → +7.61
+        line: 26... Rc8 27. Qxb2 Qd1+ 28. Kg2 Qd5+ 29. f3 h6 30. Re2 Qc5 31. Rb8 Kh7 32. Rb6
+    Qd1+ [f3d1] → +7.82 (check)
+        line: 26... Qd1+ 27. Qxd1 Rxd1+ 28. Kg2 Rxf2+ 29. Kxf2 h5 30. Rxf7 Kh8 31. Rb8+ Kh7 32. Rff8
+    Rf8 [d8f8] → +8.01
+        line: 26... Rf8 27. Rxb2 Ra8 28. Rb1 h6 29. Qe3 Qxe3 30. Rxe3 g6 31. Rb7 Ra1+ 32. Kg2
+    Rb8 [d8b8] → +8.24
+        line: 26... Rb8 27. Qxb2 Rf8 28. Qb3 Qxb3 29. Rxb3 h5 30. Kg2 g6 31. Kh3 Kg7
+
+--- ply 3: SOLVER (White) plays Qxf2 [d4f2] ---
+  captures queen on f2
+  After it, the queen on f2 now attacks: pawn f7 (defended), rook b2 (undefended); can be captured by rook b2; defended by king g1
+  Material after: White 21, Black 13
+  Threat (what White would play if Black passed): 27. Qxf7+ Kh8 28. Qxg7# → solver mates in 2
+  Engine scores for White's options here (2 legal; solver's point of view, best first, then other checks/captures):
+    Qxf2 [d4f2] → +7.40 (SOLUTION, captures queen)
+        line: 27. Qxf2 Rxf2 28. Kxf2 Rf8 29. Kg2 h5 30. Kh3 Kh7 31. Rb6 f6
+    Kh1 [g1h1] → solver gets mated in 1
+        line: 27. Kh1 Qxh2#
+
+
+=== LEVEL 385 ===
+Lichess puzzle 9baKx, rating 2435, themes: anastasiaMate endgame long mate mateIn3 pin
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 8/8/6Q1/3pk3/7P/2q3n1/P5P1/5R1K w - - 3 37
+Setup move: 37. Kg1  [h1g1]
+
+PUZZLE START (Black to move): 8/8/6Q1/3pk3/7P/2q3n1/P5P1/5RK1 b - - 4 37
+  White: Kg1 Qg6 Rf1 h4 a2 g2
+  Black: Ke5 Qc3 Ng3 d5
+  Material: White 17, Black 13 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 37... Qd4+ 38. Rf2 Ne2+ 39. Kh2 Qxh4#
+
+--- ply 1: SOLVER (Black) plays Qd4+ [c3d4] ---
+  gives check
+  After it, the queen on d4 now attacks: pawn h4 (undefended), king g1
+  Material after: White 17, Black 13
+  White's legal replies: Rf2, Kh2
+  Engine scores for Black's options here (27 legal; solver's point of view, best first, then other checks/captures):
+    Qd4+ [c3d4] → solver mates in 3 (SOLUTION, check)
+        line: 37... Qd4+ 38. Rf2 Ne2+ 39. Kf1 Qd1#
+    Qe3+ [c3e3] → 0.00 (check)
+        line: 37... Qe3+ 38. Rf2 Ne2+ 39. Kf1 Ng3+ 40. Kg1
+    Qc5+ [c3c5] → -6.87 (check)
+        line: 37... Qc5+ 38. Rf2 Qc1+ 39. Kh2 Nf1+ 40. Kh3 Ne3 41. Qe8+ Kd4 42. Rf4+ Kc3 43. Qc6+
+    Ne4 [g3e4] → -6.96
+        line: 37... Ne4 38. Qg7+ Kd6 39. Qxc3 Nxc3 40. h5 d4 41. h6 Ne2+ 42. Kf2 Nc1 43. Rxc1
+    Ne2+ [g3e2] → -7.57 (check)
+        line: 37... Ne2+ 38. Kh2 Qc4 39. Qg7+ Kd6 40. Rf6+ Kc5 41. Qe7+ Kb5 42. Rf2 Kb6 43. Rxe2
+    Kd4 [e5d4] → -8.41
+        line: 37... Kd4 38. Qf6+ Kc4 39. Qc6+ Kd4 40. Rd1+ Ke4 41. Qxd5+ Kf4 42. Rd4+ Qxd4+ 43. Qxd4+
+    Nxf1 [g3f1] → -9.42 (captures rook)
+        line: 37... Nxf1 38. Qg7+ Kf5 39. Qxc3 d4 40. Qd3+ Ke5 41. Qxf1 d3 42. Qxd3 Kf4 43. g3+
+
+--- ply 2: OPPONENT (White) plays Rf2 [f1f2] ---
+  After it, the rook on f2 can be captured by queen d4; defended by king g1
+  Material after: White 17, Black 13
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Rf2 [f1f2] → solver mates in 2 (SOLUTION)
+        line: 38. Rf2 Ne2+ 39. Kf1 Qd1#
+    Kh2 [g1h2] → solver mates in 2
+        line: 38. Kh2 Qxh4+ 39. Kg1 Ne2#
+
+--- ply 3: SOLVER (Black) plays Ne2+ [g3e2] ---
+  gives check
+  After it, the knight on e2 now attacks: king g1; can be captured by rook f2; defended by nothing
+  Material after: White 17, Black 13
+  White's legal replies: Kh2, Kh1, Kf1
+  Engine scores for Black's options here (24 legal; solver's point of view, best first, then other checks/captures):
+    Ne2+ [g3e2] → solver mates in 2 (SOLUTION, check)
+        line: 38... Ne2+ 39. Kf1 Qd1#
+    Qxh4 [d4h4] → -6.03 (captures pawn)
+        line: 38... Qxh4 39. Qe8+ Kd6 40. Qb8+ Ke6 41. Qb6+ Ke7 42. Qc5+ Ke6 43. Qe3+ Kd6 44. Rd2
+    Qe3 [d4e3] → -7.45
+        line: 38... Qe3 39. Qf6+ Ke4 40. Kh2 Nh5 41. Qe6+ Kd4 42. Qb6+ Ke4 43. Qb4+ Ke5 44. Rf3
+    Qd1+ [d4d1] → -8.10 (check)
+        line: 38... Qd1+ 39. Kh2 Ne4 40. Rf5+ Kd4 41. Qe6 Kc4 42. h5 Qd4 43. h6 Nf2 44. Qe2+
+    Qxf2+ [d4f2] → -8.36 (captures rook, check)
+        line: 38... Qxf2+ 39. Kxf2 Ne4+ 40. Kg1 Kd4 41. Qb6+ Ke5 42. g4 Nf6 43. Qe3+ Ne4 44. Qe1
+    Ne4 [g3e4] → -8.37
+        line: 38... Ne4 39. Qg7+ Ke6 40. Qxd4 Nxf2 41. Qb6+ Kf5 42. Kxf2
+    Qa1+ [d4a1] → -9.78 (check)
+        line: 38... Qa1+ 39. Kh2 Nf1+ 40. Kh3 Qc3+ 41. Rf3 Qc8+ 42. g4 Qe6 43. Qd3 Kd6 44. Rxf1
+
+--- ply 4: OPPONENT (White) plays Kh2 [g1h2] ---
+  Material after: White 17, Black 13
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Kf1 [g1f1] → solver mates in 1 (ALSO MATES — the app accepts any mate, never call it wrong)
+        line: 39. Kf1 Qd1#
+    Kh2 [g1h2] → solver mates in 1 (SOLUTION)
+        line: 39. Kh2 Qxh4#
+    Kh1 [g1h1] → solver mates in 1 (ALSO MATES — the app accepts any mate, never call it wrong)
+        line: 39. Kh1 Qxh4#
+
+--- ply 5: SOLVER (Black) plays Qxh4# [d4h4] ---
+  captures pawn on h4; CHECKMATE
+  After it, the queen on h4 now attacks: rook f2 (undefended), king h2
+  Material after: White 16, Black 13
+  Why it's mate: king h2 is checked by queen h4; escape squares: g1 covered by knight e2; g2 blocked by own pawn; g3 covered by queen h4 + knight e2; h1 covered by queen h4; h3 covered by queen h4.
+  Engine scores for Black's options here (23 legal; solver's point of view, best first, then other checks/captures):
+    Qxh4# [d4h4] → solver mates in 1 (SOLUTION, captures pawn)
+        line: 39... Qxh4#
+    Qxf2 [d4f2] → +0.22 (captures rook)
+        line: 39... Qxf2 40. Qe8+ Kd4 41. Qa4+ Ke3 42. Qb3+ Kf4 43. Qb8+ Kg4 44. Qg8+ Kxh4 45. Qh8+
+    Qf4+ [d4f4] → -8.33 (check)
+        line: 39... Qf4+ 40. Rxf4 Nxf4 41. Qg5+ Ke4 42. Qe7+ Kd4 43. Kh1 Nd3 44. Qa7+ Ke4
+    Qc4 [d4c4] → -8.39
+        line: 39... Qc4 40. Rxe2+ Qxe2 41. Qe8+ Kf6 42. Qxe2 d4 43. Qa6+ Ke5 44. Qd3
+    Qd2 [d4d2] → -8.57
+        line: 39... Qd2 40. Qe8+ Kd4 41. Rxe2 Qxe2 42. Qxe2 Kc3
+    Qd1 [d4d1] → -8.75
+        line: 39... Qd1 40. Qh5+ Kd6 41. Rxe2 Qxe2 42. Qxe2 Kd7 43. Qe5 d4 44. Kh1 d3
+
+
+=== LEVEL 386 ===
+Lichess puzzle CZy7h, rating 2388, themes: backRankMate discoveredAttack discoveredCheck endgame mate mateIn4 veryLong
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 5r2/4kp1R/8/2p5/5qP1/Q1P5/PPKr1P2/7R w - - 4 38
+Setup move: 38. Kc1  [c2c1]
+
+PUZZLE START (Black to move): 5r2/4kp1R/8/2p5/5qP1/Q1P5/PP1r1P2/2K4R b - - 5 38
+  White: Kc1 Qa3 Rh7 Rh1 g4 c3 a2 b2 f2
+  Black: Ke7 Qf4 Rf8 Rd2 f7 c5
+  Material: White 24, Black 21 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 38... Re2+ 39. Kb1 Qe4+ 40. Ka1 Re1+ 41. Rxe1 Qxe1#
+
+--- ply 1: SOLVER (Black) plays Re2+ [d2e2] ---
+  gives check
+  After it, the rook on e2 now attacks: pawn b2 (defended), pawn f2 (undefended)
+  Material after: White 24, Black 21
+  White's legal replies: Kd1, Kb1
+  Engine scores for Black's options here (43 legal; solver's point of view, best first, then other checks/captures):
+    Re2+ [d2e2] → solver mates in 4 (SOLUTION, check)
+        line: 38... Re2+ 39. Kb1 Qe4+ 40. Ka1 Re1+ 41. Rxe1 Qxe1#
+    Rxf2+ [d2f2] → 0.00 (captures pawn, check)
+        line: 38... Rxf2+ 39. Kb1 Rf1+ 40. Rxf1 Qxf1+ 41. Kc2 Qe2+ 42. Kc1 Qe1+ 43. Kc2 Qe4+ 44. Kc1
+    Rd5+ [d2d5] → 0.00 (check)
+        line: 38... Rd5+ 39. Kb1 Qe4+ 40. Kc1
+    Rd6+ [d2d6] → 0.00 (check)
+        line: 38... Rd6+ 39. Kb1 Qe4+ 40. Kc1 Qf4+
+    Rd1+ [d2d1] → 0.00 (check)
+        line: 38... Rd1+ 39. Kxd1 Rd8+ 40. Kc2 Qd2+ 41. Kb1 Qd3+ 42. Kc1 Qd2+
+    Rc8 [f8c8] → 0.00
+        line: 38... Rc8 39. f3 Qe3 40. Qb3 Rg2+ 41. Kb1 Rg1+ 42. Rxg1 Qxg1+ 43. Kc2 Qf2+ 44. Kc1
+    Rd7+ [d2d7] → -5.80 (check)
+        line: 38... Rd7+ 39. Kb1 Qc4 40. Qb3 Qxb3 41. axb3 Rb8 42. Kc2 Rbd8 43. R7h2 Rd2+ 44. Kb1
+    Rd3+ [d2d3] → -6.21 (check)
+        line: 38... Rd3+ 39. Kb1 Rc8 40. Re1+ Kf8 41. Qa6 Rcd8 42. Rh8+ Kg7 43. Rxd8 Rxd8 44. Qe2
+    Rdd8+ [d2d8] → -6.41 (check)
+        line: 38... Rdd8+ 39. Kb1 Qe4+ 40. Ka1 Qxh7 41. Qxc5+ Kf6 42. Qb6+ Kg7 43. Rxh7+ Kxh7 44. a4
+    Rd4+ [d2d4] → -7.23 (check)
+        line: 38... Rd4+ 39. Kb1 Rd2 40. Qa7+ Kd6 41. Ka1 Qxf2 42. Qb6+ Ke7 43. a3
+    Qxg4 [f4g4] → -7.80 (captures pawn)
+        line: 38... Qxg4 39. Qxc5+ Rd6 40. R7h4 Qe6 41. Qa7+ Rd7 42. Qa4 Qb6 43. Re4+ Kd8 44. Rhe1
+    Qxf2 [f4f2] → -8.94 (captures pawn)
+        line: 38... Qxf2 39. R7h2 Qe3 40. Rxd2 Rd8 41. Qa7+ Kf8 42. Rh8+ Kg7
+  Playing a later solution move now instead:
+    Qe4 [f4e4] → -7.62
+        line: 38... Qe4 39. Kxd2 Rd8+ 40. Kc1 Qd5 41. Qa7+ Kf8 42. Rh8+ Kg7 43. R1h7+ Kg6
+
+--- ply 2: OPPONENT (White) plays Kb1 [c1b1] ---
+  Material after: White 24, Black 21
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Kb1 [c1b1] → solver mates in 3 (SOLUTION)
+        line: 39. Kb1 Qe4+ 40. Ka1 Re1+ 41. Rxe1 Qxe1#
+    Kd1 [c1d1] → solver mates in 1 (ALSO MATES — the app accepts any mate, never call it wrong)
+        line: 39. Kd1 Qd2#
+
+--- ply 3: SOLVER (Black) plays Qe4+ [f4e4] ---
+  gives check
+  After it, the queen on e4 now attacks: rook h7 (defended), pawn g4 (undefended), king b1, rook h1 (defended)
+  Material after: White 24, Black 21
+  White's legal replies: Kc1, Ka1
+  Engine scores for Black's options here (43 legal; solver's point of view, best first, then other checks/captures):
+    Qe4+ [f4e4] → solver mates in 3 (SOLUTION, check)
+        line: 39... Qe4+ 40. Ka1 Re1+ 41. Rxe1 Qxe1#
+    Re8 [f8e8] → -5.13
+        line: 39... Re8 40. Qxc5+ Kd8 41. Qa5+ Kc8 42. Qf5+ Qxf5+ 43. gxf5 R8e7
+    Qc7 [f4c7] → -5.22
+        line: 39... Qc7 40. Qa6 Re6 41. Qd3 Qf4 42. f3
+    Qc4 [f4c4] → -5.46
+        line: 39... Qc4 40. Qa7+ Kf6 41. Qb6+ Re6 42. Qb7 Qd3+ 43. Ka1
+    Qb8 [f4b8] → -5.72
+        line: 39... Qb8 40. R7h5 Qb5
+    Qe5 [f4e5] → -6.10
+        line: 39... Qe5 40. Qa7+ Ke8 41. Qa8+ Ke7 42. Qb7+ Kf6 43. g5+ Qxg5 44. R7h6+ Kg7
+    Qxf2 [f4f2] → -7.01 (captures pawn)
+        line: 39... Qxf2 40. Qa7+ Ke8 41. Qa8+ Ke7 42. Qb7+ Ke6 43. R7h6+ f6 44. Qb6+ Kf7 45. a3
+    Qxg4 [f4g4] → -7.49 (captures pawn)
+        line: 39... Qxg4 40. Qxc5+ Ke8 41. R7h4 Qg6+ 42. Ka1 Qc2 43. Qc6+ Ke7 44. Qb7+ Ke6
+    Rxf2 [e2f2] → -9.10 (captures pawn)
+        line: 39... Rxf2 40. Re1+ Kd8 41. Qa8+ Kc7 42. Qa7+ Kd8 43. Qe7+ Kc8 44. Qxf8+ Kb7 45. Re7+
+    Rxb2+ [e2b2] → -9.94 (captures pawn, check)
+        line: 39... Rxb2+ 40. Kxb2 Rc8 41. Ka1 Qc4 42. Re1+ Kd6 43. Rh6+ Kd5 44. Rd1+ Ke4 45. f3+
+    Re1+ [e2e1] → -14.18 (check)
+        line: 39... Re1+ 40. Rxe1+ Kd6 41. Qa6+ Kc7 42. Rh6 Qxh6 43. Qxh6 Rd8 44. Qg5 Rd7 45. Qxc5+
+    Qf5+ [f4f5] → -17.39 (check)
+        line: 39... Qf5+ 40. gxf5 Re5 41. Qa7+ Kd6 42. R7h6+ f6 43. Rd1+ Rd5 44. Rxd5+ Kxd5 45. Qe7
+
+--- ply 4: OPPONENT (White) plays Ka1 [b1a1] ---
+  Material after: White 24, Black 21
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Ka1 [b1a1] → solver mates in 2 (SOLUTION)
+        line: 40. Ka1 Re1+ 41. Rxe1 Qxe1#
+    Kc1 [b1c1] → solver mates in 1 (ALSO MATES — the app accepts any mate, never call it wrong)
+        line: 40. Kc1 Qc2#
+
+--- ply 5: SOLVER (Black) plays Re1+ [e2e1] ---
+  gives check
+  After it, the rook on e1 now attacks: king a1, rook h1 (defended); can be captured by rook h1; defended by queen e4
+  Material after: White 24, Black 21
+  White's legal replies: Rxe1
+  Engine scores for Black's options here (41 legal; solver's point of view, best first, then other checks/captures):
+    Re1+ [e2e1] → solver mates in 2 (SOLUTION, check)
+        line: 40... Re1+ 41. Rxe1 Qxe1#
+    Ke8 [e7e8] → 0.00
+        line: 40... Ke8 41. b4 Re1+ 42. Rxe1 Qxe1+ 43. Kb2 Qd2+ 44. Kb3 Qd1+ 45. Kb2
+    Qxh7 [e4h7] → -6.70 (captures rook)
+        line: 40... Qxh7 41. Qxc5+ Kf6 42. g5+ Kg7 43. Rxh7+ Kxh7 44. a4 Kg7 45. Qb5 Rfe8 46. f4
+    Qc6 [e4c6] → -6.86
+        line: 40... Qc6 41. Qa7+ Kd8 42. Rh8 Rxh8 43. Rxh8+ Re8
+    Rd8 [f8d8] → -6.86
+        line: 40... Rd8 41. Qxc5+ Rd6
+    Rd2 [e2d2] → -6.86
+        line: 40... Rd2 41. Qxc5+ Rd6 42. Qb4 Qxb4 43. cxb4
+    Qxg4 [e4g4] → -9.81 (captures pawn)
+        line: 40... Qxg4 41. Qxc5+ Ke8 42. R7h6 Re6 43. Qc8+ Ke7 44. Rxe6+ Qxe6 45. Qc5+ Ke8 46. Rd1
+    Qxh1+ [e4h1] → -10.56 (captures rook, check)
+        line: 40... Qxh1+ 41. Rxh1 Re5 42. Qa7+ Kf6 43. f4 Rh8 44. fxe5+ Kg7 45. Rxh8 Kxh8 46. Qb6
+    Rxb2 [e2b2] → -11.01 (captures pawn)
+        line: 40... Rxb2 41. Qxc5+ Ke8 42. Kxb2 Qe2+ 43. Ka1 Qd2 44. Qc8+ Ke7 45. Qc7+ Kf6
+    Rxf2 [e2f2] → -12.42 (captures pawn)
+        line: 40... Rxf2 41. Qxc5+ Ke8 42. Qxf2 Qxg4 43. Re1+ Kd7 44. Qa7+ Kc6 45. Rh6+ f6 46. Qa6+
+    Qb1+ [e4b1] → -15.87 (check)
+        line: 40... Qb1+ 41. Kxb1 Rd8 42. Qa7+ Rd7 43. Rxf7+ Kxf7 44. Qxd7+ Kg8 45. Qh7+ Kf8 46. Qf5+
+
+--- ply 6: OPPONENT (White) plays Rxe1 [h1e1] ---
+  captures rook on e1
+  After it, the rook on e1 now attacks: queen e4 (undefended); can be captured by queen e4; defended by nothing
+  Material after: White 24, Black 16
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Rxe1 [h1e1] → solver mates in 1 (SOLUTION, captures rook)
+        line: 41. Rxe1 Qxe1#
+
+--- ply 7: SOLVER (Black) plays Qxe1# [e4e1] ---
+  captures rook on e1; CHECKMATE
+  After it, the queen on e1 now attacks: pawn c3 (defended), pawn f2 (undefended), king a1
+  Material after: White 19, Black 16
+  Why it's mate: king a1 is checked by queen e1; escape squares: a2 blocked by own pawn; b1 covered by queen e1; b2 blocked by own pawn.
+  Engine scores for Black's options here (18 legal; solver's point of view, best first, then other checks/captures):
+    Qxe1# [e4e1] → solver mates in 1 (SOLUTION, captures rook)
+        line: 41... Qxe1#
+    Qe2 [e4e2] → -19.69
+        line: 41... Qe2 42. Qxc5+ Kd8 43. Qxf8+ Kc7 44. Qxf7+ Kd6 45. Qc7+ Kd5 46. Qb7+ Kc5 47. Rc7+
+    Ke6 [e7e6] → -22.69
+        line: 41... Ke6 42. Rxe4+ Kd6 43. Rh6+ Kd7 44. Qa7+ Kc8 45. Qxc5+ Kb7 46. Qe7+ Kb8 47. Qxf8+
+    Kd6 [e7d6] → -24.20
+        line: 41... Kd6 42. Rxe4 Rd8 43. Rd4+ Ke7 44. Qxc5+ Rd6 45. Qxd6+ Ke8
+    Qe5 [e4e5] → -25.88
+        line: 41... Qe5 42. Qxc5+ Kd7 43. Qxe5 Kc8 44. Qc5+ Kb8 45. Qxf8+ Kb7 46. Qxf7+ Kb6 47. Qb7+
+    Re8 [f8e8] → solver gets mated in 10
+        line: 41... Re8 42. Rxe4+ Kf6 43. Qa6+ Re6 44. Rxf7+ Kxf7 45. Qxe6+ Kf8 46. Qe7+ Kg8 47. Qe8+
+
+
+=== LEVEL 387 ===
+Lichess puzzle wCPuM, rating 2400, themes: crushing deflection discoveredAttack middlegame skewer veryLong
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): 2b1k2r/4np1p/6p1/6P1/3B4/4PK2/q3BR1P/8 b k - 2 30
+Setup move: 30... Rf8  [h8f8]
+
+PUZZLE START (White to move): 2b1kr2/4np1p/6p1/6P1/3B4/4PK2/q3BR1P/8 w - - 3 31
+  White: Kf3 Rf2 Bd4 Be2 g5 e3 h2
+  Black: Ke8 Qa2 Rf8 Bc8 Ne7 f7 h7 g6
+  Material: White 14, Black 23 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 31. Bb5+ Bd7 32. Rxa2 Bxb5 33. Ra8+ Kd7 34. Rxf8
+
+--- ply 1: SOLVER (White) plays Bb5+ [e2b5] ---
+  gives check
+  After it, the bishop on b5 now attacks: king e8
+  Material after: White 14, Black 23
+  Black's legal replies: Bd7, Kd8, Nc6
+  Engine scores for White's options here (25 legal; solver's point of view, best first, then other checks/captures):
+    Bb5+ [e2b5] → +5.39 (SOLUTION, check)
+        line: 31. Bb5+ Bd7 32. Rxa2 Bxb5 33. Ra8+ Kd7 34. Rxf8 Bc4 35. e4 Nc6 36. Bf6 Be6
+    Bf6 [d4f6] → -8.51
+        line: 31. Bf6 Bb7+ 32. e4 Qb3+ 33. Kf4 Ng8 34. e5 Nxf6 35. exf6 Qb4+ 36. Kg3
+    Bc5 [d4c5] → -8.96
+        line: 31. Bc5 Bb7+ 32. Kg3
+    Bc3 [d4c3] → -9.03
+        line: 31. Bc3 Qd5+ 32. e4 Qxg5 33. h4 Qh5+ 34. Kg3 Qc5
+    Ba1 [d4a1] → -9.16
+        line: 31. Ba1
+    Bb2 [d4b2] → -9.16
+        line: 31. Bb2 Qd5+ 32. e4 Qb3+ 33. Kf4 Bh3
+
+--- ply 2: OPPONENT (Black) plays Bd7 [c8d7] ---
+  After it, the bishop on d7 now attacks: bishop b5 (undefended); can be captured by bishop b5; defended by king e8
+  Material after: White 14, Black 23
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    Bd7 [c8d7] → +4.03 (SOLUTION)
+        line: 31... Bd7 32. Rxa2 Bc6+ 33. Bxc6+ Nxc6 34. Bc5 Rh8 35. Ra8+ Nd8 36. Ke4 Kd7 37. Kd5
+    Nc6 [e7c6] → +7.14
+        line: 31... Nc6 32. Bxc6+ Ke7 33. Rxa2 Kd6 34. Ba8 Kc7 35. Bd5 Rd8 36. Ra7+ Kb8 37. e4
+    Kd8 [e8d8] → solver mates in 1 (ALSO MATES — the app accepts any mate, never call it wrong)
+        line: 31... Kd8 32. Bb6#
+
+--- ply 3: SOLVER (White) plays Rxa2 [f2a2] ---
+  captures queen on a2
+  Material after: White 14, Black 14
+  Threat (what White would play if Black passed): 32. Ra8+ Nc8 33. Rxc8+ Ke7 34. Bc5+ Ke6 35. Bc4+ Kf5 36. Rxf8 Be6 → +9.22
+  Engine scores for White's options here (32 legal; solver's point of view, best first, then other checks/captures):
+    Rxa2 [f2a2] → +4.88 (SOLUTION, captures queen)
+        line: 32. Rxa2 Bc6+ 33. Bxc6+ Nxc6 34. Ra8+ Nd8 35. Bc5 Rh8 36. Ke4 Kd7 37. Kd5 h6
+    Bxd7+ [b5d7] → +0.10 (captures bishop, check)
+        line: 32. Bxd7+ Kxd7 33. Rxa2 Nc6 34. Bf6 Rb8 35. e4 Rb3+ 36. Kf4 Rb1 37. Ra8 Rf1+
+    Bd3 [b5d3] → -9.44
+        line: 32. Bd3 Qd5+ 33. Be4 Qxg5 34. Ra2 Qh5+ 35. Kg2 Qh3+ 36. Kf2 Qxh2+ 37. Kf3
+    Kg3 [f3g3] → -9.55
+        line: 32. Kg3 Qd5 33. Bxd7+ Kxd7 34. Bf6 Rb8 35. Bxe7 Qe5+ 36. Kg2 Kxe7 37. Rxf7+ Kxf7
+    h3 [h2h3] → -9.55
+        line: 32. h3 Qd5+ 33. e4
+    Be2 [b5e2] → -9.83
+        line: 32. Be2 Qd5+ 33. e4 Qxg5 34. Rg2 Qh5+ 35. Kf2 Qh4+ 36. Kg1 Qxe4 37. Bf6 Qb1+
+
+--- ply 4: OPPONENT (Black) plays Bxb5 [d7b5] ---
+  captures bishop on b5
+  Material after: White 11, Black 14
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    Bc6+ [d7c6] → +4.65 (check)
+        line: 32... Bc6+ 33. Bxc6+ Nxc6 34. Bc5 Rh8 35. Ra8+ Nd8 36. Ra7 Rg8 37. Be7 Nc6 38. Ra8+
+    Bxb5 [d7b5] → +5.46 (SOLUTION, captures bishop)
+        line: 32... Bxb5 33. Ra8+ Kd7 34. Rxf8 Bc4 35. e4 Nc6 36. Bf6 Nb4 37. Rd8+ Kc7 38. Rh8
+    f6 [f7f6] → +7.33
+        line: 32... f6 33. Ra8+ Kf7 34. Bc4+ Kg7 35. Ra7 Nc6 36. Rxd7+ Kh8 37. Bc3 Ne5+ 38. Bxe5
+    Kd8 [e8d8] → +7.38
+        line: 32... Kd8 33. Ra8+ Nc8 34. Bb6+ Ke7 35. Bc5+ Nd6 36. Bxd6+ Kxd6 37. Rxf8 Bxb5 38. Rxf7
+    Nf5 [e7f5] → +7.49
+        line: 32... Nf5 33. Ra8+ Ke7 34. Bc5+ Nd6 35. Bxd6+ Kxd6 36. Rxf8 Bxb5 37. Rxf7 Bc4 38. Rxh7
+
+--- ply 5: SOLVER (White) plays Ra8+ [a2a8] ---
+  gives check
+  After it, the rook on a8 now attacks: king e8
+  Material after: White 11, Black 14
+  Black's legal replies: Kd7, Nc8
+  Engine scores for White's options here (32 legal; solver's point of view, best first, then other checks/captures):
+    Ra8+ [a2a8] → +5.04 (SOLUTION, check)
+        line: 33. Ra8+ Kd7 34. Rxf8 Bc4 35. e4 Be6 36. Rh8 Kc6 37. Bf6 Nc8 38. Rxh7 Kb5
+    Bg7 [d4g7] → -0.79
+        line: 33. Bg7 Bc6+ 34. e4 f5 35. gxf6 Rf7 36. Kf4 Bb7 37. Ra3 Nc6 38. Rh3 Rc7
+    Ra5 [a2a5] → -2.81
+        line: 33. Ra5
+    Ke4 [f3e4] → -2.96
+        line: 33. Ke4 Nc8 34. Ke5 Kd7 35. Rd2
+    Bc3 [d4c3] → -3.16
+        line: 33. Bc3 f5 34. gxf6 Nc6 35. Kf4 Kf7 36. Rb2 Rb8 37. Kg5
+    Kf2 [f3f2] → -3.32
+        line: 33. Kf2
+
+--- ply 6: OPPONENT (Black) plays Kd7 [e8d7] ---
+  Material after: White 11, Black 14
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    Kd7 [e8d7] → +5.21 (SOLUTION)
+        line: 33... Kd7 34. Rxf8 Bc4 35. Rh8 Kd6 36. Rxh7 Nc6 37. Bf6 Nb4 38. Rh8 Na6 39. e4
+    Nc8 [e7c8] → +7.85
+        line: 33... Nc8 34. Rxc8+ Ke7 35. Bc5+ Ke6 36. Bxf8 f5 37. Kf4 Kd7 38. Rc5 Bd3 39. Ke5
+
+--- ply 7: SOLVER (White) plays Rxf8 [a8f8] ---
+  captures rook on f8
+  After it, the rook on f8 now attacks: pawn f7 (undefended)
+  Material after: White 11, Black 9
+  Threat (what White would play if Black passed): 34. Rxf7 Ke6 35. Rxh7 Nc6 36. Bf6 Ne5+ 37. Bxe5 Kxe5 38. Re7+ Kd6 39. Rg7 Ke5 → +6.31
+  Engine scores for White's options here (31 legal; solver's point of view, best first, then other checks/captures):
+    Rxf8 [a8f8] → +5.13 (SOLUTION, captures rook)
+        line: 34. Rxf8 Ke6 35. e4 Nc6 36. Bc3 Bc4 37. Rh8 Kd6 38. Bg7 Kc5 39. Ke3 Kb4
+    Ra2 [a8a2] → -5.10
+        line: 34. Ra2 Nc6 35. Bf6 Rc8 36. Kf4 Bc4 37. Ra3 Be6 38. Rc3 Rb8 39. e4 Rb3
+    Ra1 [a8a1] → -5.18
+        line: 34. Ra1 Bc6+ 35. e4 Rb8 36. Kf4 Rb4 37. Rd1 Ke6 38. Ke3 Rb3+ 39. Kf4 Rh3
+    Ra7+ [a8a7] → -5.26 (check)
+        line: 34. Ra7+ Ke6 35. Bf6 Nd5 36. Bd4 Rb8 37. e4 Nb6 38. Rc7 Nd7 39. Kf4 Ra8
+    Ra3 [a8a3] → -5.33
+        line: 34. Ra3 Bc6+ 35. Kf4 Ke6 36. e4 Ra8 37. Rc3 Ra4 38. Ke3 Rb4 39. Rc5 Rb3+
+    Ra5 [a8a5] → -5.51
+        line: 34. Ra5 Bc6+ 35. Kf4 Nd5+ 36. Kg3 Rc8 37. Ra7+ Ke8 38. Kf2 Nc7 39. Bf6 Bd7
+    Rd8+ [a8d8] → -8.66 (check)
+        line: 34. Rd8+ Rxd8 35. Bf6 Bc6+ 36. e4 Re8 37. Bxe7 Rxe7 38. Kf2 Kd6
+
+
+=== LEVEL 388 ===
+Lichess puzzle nirIm, rating 2405, themes: advantage endgame pin short
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 3r3k/1p4p1/8/1P6/P4p1p/4nP1P/1R4P1/1B1rR1K1 w - - 1 47
+Setup move: 47. Re2  [b2e2]
+
+PUZZLE START (Black to move): 3r3k/1p4p1/8/1P6/P4p1p/4nP1P/4R1P1/1B1rR1K1 b - - 2 47
+  White: Kg1 Re2 Re1 Bb1 b5 a4 f3 h3 g2
+  Black: Kh8 Rd8 Rd1 Ne3 b7 g7 f4 h4
+  Material: White 18, Black 17 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 47... R8d2 48. Kf2 Rxe1
+
+--- ply 1: SOLVER (Black) plays R8d2 [d8d2] ---
+  After it, the rook on d2 now attacks: rook e2 (defended); can be captured by rook e2; defended by rook d1
+  Material after: White 18, Black 17
+  Threat (what Black would play if White passed): 48... Rxe2 49. Rxd1 Nxd1 50. Kf1 Rb2 51. Be4 Ne3+ 52. Ke1 Ra2 53. Bxb7 Rxa4 54. Kd2 → +7.63
+  Engine scores for Black's options here (32 legal; solver's point of view, best first, then other checks/captures):
+    R8d2 [d8d2] → +5.35 (SOLUTION)
+        line: 47... R8d2 48. Kf2 Rxe1 49. Rxd2 Rxb1 50. Ke2 Rb4 51. Rd7 b6 52. Rd6 Kh7 53. Rxb6
+    b6 [b7b6] → -0.28
+        line: 47... b6 48. Be4 g5 49. a5 bxa5 50. b6 a4 51. b7 Kg7 52. Kf2 a3 53. Ra2
+    R8d6 [d8d6] → -0.40
+        line: 47... R8d6 48. Kf2 g5 49. Rxd1 Nxd1+ 50. Ke1 Nc3 51. Re8+ Kg7
+    R8d4 [d8d4] → -0.42
+        line: 47... R8d4 48. Bg6 Rd6 49. Be4 b6 50. Kf2 R1d4 51. Ra2 Kg8 52. Rc1 Kf7 53. Rc6
+    Kg8 [h8g8] → -0.54
+        line: 47... Kg8 48. Be4 b6 49. a5 bxa5 50. b6 a4 51. b7 a3 52. Kf2 Kf7 53. Ra2
+    g6 [g7g6] → -0.64
+        line: 47... g6 48. Bxg6 R8d4 49. a5 Rd5 50. b6 Rxe1+ 51. Rxe1 Rxa5 52. Rb1 Rg5 53. Be4
+    Rxe1+ [d1e1] → -1.10 (captures rook, check)
+        line: 47... Rxe1+ 48. Rxe1 Rd4 49. Bg6 Rxa4 50. Rc1 Rc4 51. Ra1 Rc8 52. Ra7 Rb8 53. b6
+    Rxb1 [d1b1] → -6.50 (captures bishop)
+        line: 47... Rxb1 48. Rxb1 Ra8 49. Ra1 b6 50. a5 Kg8 51. a6 Kf7 52. Kf2 Ke7 53. Rc1
+    Nxg2 [e3g2] → -7.50 (captures pawn)
+        line: 47... Nxg2 48. Kxg2 Rxe1 49. Rxe1 g6 50. Be4 b6 51. a5 bxa5 52. b6 a4 53. b7
+
+--- ply 2: OPPONENT (White) plays Kf2 [g1f2] ---
+  After it, the king on f2 now attacks: knight e3 (defended)
+  Material after: White 18, Black 17
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Rxd2 [e2d2] → +4.40 (captures rook)
+        line: 48. Rxd2 Rxe1+ 49. Kf2 Rxb1 50. Ke2 Rb4 51. Rd7 b6 52. Rd6 Rxa4 53. Rxb6 Kh7
+    Kf2 [g1f2] → +4.43 (SOLUTION)
+        line: 48. Kf2 Rxe1 49. Rxd2 Rxb1 50. Ke2 Ra1 51. Rd7 b6 52. Rd6 Rxa4 53. Rxb6 Kh7
+    Bd3 [b1d3] → +6.41
+        line: 48. Bd3 Rxd3 49. a5 Rxe1+ 50. Rxe1 Ra3 51. b6 Rxa5 52. Rb1 Kh7 53. Rb4 g5
+    Be4 [b1e4] → +7.40
+        line: 48. Be4 Rxe2 49. Rxd1 Nxd1 50. Kf1 Ra2 51. Ke1 Ne3 52. Bxb7 Nxg2+ 53. Kf1 Ne3+
+    Bc2 [b1c2] → +7.43
+        line: 48. Bc2 Rxe2 49. Rxd1 Nxd1 50. Bxd1 Re1+ 51. Kf2 Rxd1 52. a5 Ra1 53. a6 bxa6
+
+--- ply 3: SOLVER (Black) plays Rxe1 [d1e1] ---
+  captures rook on e1
+  After it, the rook on e1 now attacks: rook e2 (defended), bishop b1 (undefended); can be captured by rook e2, king f2; defended by nothing
+  Material after: White 13, Black 17
+  Threat (what Black would play if White passed): 49... Rdxe2# → solver mates in 1
+  Engine scores for Black's options here (24 legal; solver's point of view, best first, then other checks/captures):
+    Rxe1 [d1e1] → +4.44 (SOLUTION, captures rook)
+        line: 48... Rxe1 49. Rxd2 Rxb1 50. Ke2 Kh7 51. Rd7 b6 52. Rd6 Ra1 53. Rxb6 Rxa4 54. Rb8
+    Rd7 [d2d7] → -1.21
+        line: 48... Rd7
+    g5 [g7g5] → -1.26
+        line: 48... g5 49. Be4 Rxe1 50. Rxd2 Ra1 51. Ke2 Rxa4 52. Rd7
+    Rd4 [d2d4] → -1.42
+        line: 48... Rd4 49. Rxd1 Rxd1 50. Rb2 Rd4 51. Ra2 Rb4 52. Bg6 Kg8 53. Rd2 Kf8 54. Rd7
+    g6 [g7g6] → -1.76
+        line: 48... g6 49. Be4 Rd4 50. a5 Ra4 51. Rxd1 Nxd1+ 52. Ke1
+    Rd5 [d2d5] → -1.96
+        line: 48... Rd5 49. Be4 Rxe1 50. Rxe1 Rd2+ 51. Re2 Rd4 52. Ra2 Nd1+ 53. Kf1
+    Rxe2+ [d2e2] → -3.65 (captures rook, check)
+        line: 48... Rxe2+ 49. Kxe2 Rd4 50. Rc1 g5 51. Be4 Rxa4 52. Bxb7 Kg7 53. Kd3 Nxg2 54. Bc6
+    Rxb1 [d1b1] → -5.22 (captures bishop)
+        line: 48... Rxb1 49. Rxd2 Rb3 50. Ra2 Kh7 51. Rc1 Kh6 52. Rc7 Rb1 53. Ke2 Nxg2 54. Rxb7
+    Ng4+ [e3g4] → -7.36 (check)
+        line: 48... Ng4+ 49. fxg4 g5 50. Rxd1 Rxd1 51. Be4 Ra1 52. Bxb7 Rxa4 53. Be4 Ra5
+    Nxg2 [e3g2] → -9.92 (captures pawn)
+        line: 48... Nxg2 49. Rxd1 Rxe2+ 50. Kxe2 Kg8 51. a5 Ne3 52. Rd8+ Kf7 53. a6 bxa6 54. bxa6
+
+
+=== LEVEL 389 ===
+Lichess puzzle uXQWQ, rating 2415, themes: advancedPawn crushing endgame master sacrifice short
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): 4r2k/4r3/5RPB/p1p5/3p4/6K1/P7/8 b - - 0 40
+Setup move: 40... Re6  [e7e6]
+
+PUZZLE START (White to move): 4r2k/8/4rRPB/p1p5/3p4/6K1/P7/8 w - - 1 41
+  White: Kg3 Rf6 Bh6 g6 a2
+  Black: Kh8 Re8 Re6 a5 c5 d4
+  Material: White 10, Black 13 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 41. Rf8+ Rxf8 42. g7+
+
+--- ply 1: SOLVER (White) plays Rf8+ [f6f8] ---
+  gives check
+  After it, the rook on f8 now attacks: rook e8 (defended), king h8; can be captured by rook e8; defended by bishop h6
+  Material after: White 10, Black 13
+  Black's legal replies: Rxf8
+  Engine scores for White's options here (26 legal; solver's point of view, best first, then other checks/captures):
+    Rf8+ [f6f8] → +6.28 (SOLUTION, check)
+        line: 41. Rf8+ Rxf8 42. g7+ Kh7 43. gxf8=Q Rxh6 44. Qxc5 d3 45. Qxa5 Kg7 46. Qc7+ Kf8
+    g7+ [g6g7] → -1.49 (check)
+        line: 41. g7+ Kh7 42. Rf8 Rg6+ 43. Kf4 Kxh6 44. Rxe8 Rxg7 45. Rc8 Rg5 46. Rc6+ Kh5
+    Rf5 [f6f5] → -5.94
+        line: 41. Rf5 Rxg6+ 42. Bg5 c4 43. Kf4 d3 44. Rd5 c3 45. Rxd3 Rf8+ 46. Kg4 Rc6
+    Bg5 [h6g5] → -6.17
+        line: 41. Bg5 Rxf6 42. Bxf6+ Kg8 43. a4 Rf8 44. Be7 Rf5 45. Bd8 c4 46. Kg4 Rf1
+    Kh2 [g3h2] → -6.87
+        line: 41. Kh2 Rxf6
+    Rxe6 [f6e6] → -6.98 (captures rook)
+        line: 41. Rxe6 Rxe6 42. Bf4 a4 43. Bb8 Kg8 44. Kf2 c4 45. Ba7 d3 46. Bd4 d2
+    Bg7+ [h6g7] → -7.99 (check)
+        line: 41. Bg7+ Kxg7 42. Rf7+ Kxg6 43. Rf4 Re1 44. Rg4+ Kf6 45. Rf4+ Ke5 46. Rf7 Kd5
+
+--- ply 2: OPPONENT (Black) plays Rxf8 [e8f8] ---
+  captures rook on f8
+  After it, the rook on f8 can be captured by bishop h6; defended by nothing
+  Material after: White 5, Black 13
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    Rxf8 [e8f8] → +5.42 (SOLUTION, captures rook)
+        line: 41... Rxf8 42. g7+ Kh7 43. gxf8=Q Rg6+ 44. Kf2 Rxh6 45. Qe7+ Kg8 46. Qd8+ Kg7 47. Qxa5
+
+--- ply 3: SOLVER (White) plays g7+ [g6g7] ---
+  gives check
+  After it, the pawn on g7 now attacks: rook f8 (undefended), king h8; can be captured by king h8; defended by bishop h6
+  Material after: White 5, Black 13
+  Black's legal replies: Kh7, Kg8
+  Engine scores for White's options here (15 legal; solver's point of view, best first, then other checks/captures):
+    g7+ [g6g7] → +6.33 (SOLUTION, check)
+        line: 42. g7+ Kh7 43. gxf8=Q Rxh6 44. Qxc5 Rg6+ 45. Kf4 Rf6+ 46. Kg5 Rg6+ 47. Kf5 d3
+    Bxf8 [h6f8] → -7.47 (captures rook)
+        line: 42. Bxf8 Rxg6+ 43. Kf2 Rf6+ 44. Ke2 Rxf8 45. Kd3 Rf1 46. Ke4 Kh7 47. a3 Ra1
+    Kh3 [g3h3] → -8.30
+        line: 42. Kh3
+    Kg2 [g3g2] → -8.42
+        line: 42. Kg2 Rxg6+ 43. Kh2 Rxh6+ 44. Kg1 Rg8+ 45. Kf1 Rf6+ 46. Ke1
+    Kh4 [g3h4] → -9.02
+        line: 42. Kh4 Rf1 43. g7+ Kg8 44. Kg5 Rg1+ 45. Kf5
+    Bg5 [h6g5] → -9.40
+        line: 42. Bg5 Kg7 43. Kh2 c4 44. Kh1 Re1+ 45. Kh2 Rh8+ 46. Kg3
+    Bg7+ [h6g7] → solver gets mated in 3 (check)
+        line: 42. Bg7+ Kxg7 43. Kh4 Rxg6 44. a4 Rh8#
+
+
+=== LEVEL 390 ===
+Lichess puzzle wj1lW, rating 2452, themes: crushing endgame short
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): 4b2k/6p1/5pPp/p1pp1P2/P7/1PR5/2P2KP1/3Nr3 b - - 3 34
+Setup move: 34... Rxd1  [e1d1] (captures knight)
+
+PUZZLE START (White to move): 4b2k/6p1/5pPp/p1pp1P2/P7/1PR5/2P2KP1/3r4 w - - 0 35
+  White: Kf2 Rc3 g6 f5 a4 b3 c2 g2
+  Black: Kh8 Rd1 Be8 g7 f6 h6 a5 c5 d5
+  Material: White 11, Black 14 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 35. Re3 Bd7 36. Re7
+
+--- ply 1: SOLVER (White) plays Re3 [c3e3] ---
+  After it, the rook on e3 now attacks: bishop e8 (undefended)
+  Material after: White 11, Black 14
+  Threat (what White would play if Black passed): 35. Rxe8# → solver mates in 1
+  Engine scores for White's options here (14 legal; solver's point of view, best first, then other checks/captures):
+    Re3 [c3e3] → +5.03 (SOLUTION)
+        line: 35. Re3 Bd7 36. Re7 Kg8 37. Rxd7 Kf8 38. Rf7+ Kg8 39. Rc7 Kf8 40. Rxc5 Rd2+
+    Ke2 [f2e2] → -0.80
+        line: 35. Ke2 Rd4 36. Rxc5 Kg8 37. Rxa5 Kf8 38. Ra8 Ke7 39. a5 Bb5+ 40. Kf3 Rd2
+    Rxc5 [c3c5] → -2.04 (captures pawn)
+        line: 35. Rxc5 Kg8 36. Rxa5 Kf8 37. Ra8 Rd2+ 38. Ke3 Rxc2 39. a5 Rxg2 40. b4 Rb2
+    g4 [g2g4] → -2.51
+        line: 35. g4 Kg8 36. Rxc5 Kf8 37. Rxa5 Rd2+ 38. Ke3 Rxc2 39. Kd3 Rc8 40. Ra7 Rb8
+    g3 [g2g3] → -2.90
+        line: 35. g3 Kg8 36. Rxc5 Kf8 37. g4 d4 38. Ke2 Rg1 39. Rxa5 Rxg4 40. Ra8 Ke7
+    b4 [b3b4] → -3.48
+        line: 35. b4 axb4 36. Re3 Bxa4 37. g4 Kg8 38. Re7 Rd4 39. Kg3 Kf8
+
+--- ply 2: OPPONENT (Black) plays Bd7 [e8d7] ---
+  After it, the bishop on d7 now attacks: pawn f5 (undefended), pawn a4 (defended)
+  Material after: White 11, Black 14
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    Bc6 [e8c6] → +5.61
+        line: 35... Bc6 36. Re6 Bd7 37. Re7 Kg8 38. Rxd7 Kf8 39. Rd8+ Ke7 40. Rg8 Kd6 41. Rxg7
+    Bd7 [e8d7] → +5.61 (SOLUTION)
+        line: 35... Bd7 36. Re7 Kg8 37. Rxd7 Kf8 38. Rd8+ Ke7 39. Rg8 Kd6 40. Rxg7 Rd4 41. Rg8
+    Rd2+ [d1d2] → +6.91 (check)
+        line: 35... Rd2+ 36. Ke1 Bc6 37. Kxd2 Kg8 38. Re6 Bd7 39. Re7 Bc6 40. Rc7 Be8 41. Rxc5
+    Bf7 [e8f7] → +10.04
+        line: 35... Bf7 36. gxf7 Kh7 37. Re8 Re1 38. Rxe1 h5 39. Re6 d4 40. f8=Q
+    Re1 [d1e1] → +12.50
+        line: 35... Re1 36. Rxe1 Bd7 37. Re7 Kg8 38. Rxd7 Kf8 39. Rf7+ Ke8 40. Kf3 Kd8 41. Rxg7
+
+--- ply 3: SOLVER (White) plays Re7 [e3e7] ---
+  After it, the rook on e7 now attacks: bishop d7 (undefended), pawn g7 (defended)
+  Material after: White 11, Black 14
+  Threat (what White would play if Black passed): 36. Rxd7 Rd2+ 37. Ke1 Re2+ 38. Kxe2 c4 39. Rd8# → solver mates in 4
+  Engine scores for White's options here (20 legal; solver's point of view, best first, then other checks/captures):
+    Re7 [e3e7] → +5.27 (SOLUTION)
+        line: 36. Re7 Kg8 37. Rxd7 Kf8 38. Rf7+ Kg8 39. Rc7 Kf8 40. Rxc5 Rc1 41. Rxd5 Rxc2+
+    Re2 [e3e2] → 0.00
+        line: 36. Re2 Kg8 37. Re7 Bc6 38. Re6 Bd7
+    g4 [g2g4] → -0.20
+        line: 36. g4 Rd2+ 37. Kf1 d4 38. Re7 Bc6 39. Rc7 Bd5 40. Rxc5 d3 41. cxd3 Rxd3
+    g3 [g2g3] → -0.29
+        line: 36. g3 Rd2+ 37. Kf1 d4 38. Re7 Bc6 39. Rc7 Bd5 40. Rxc5 d3 41. c4 Bg8
+    Kg3 [f2g3] → -0.52
+        line: 36. Kg3 d4 37. Re7 Bc6 38. Rc7 Bd5 39. Rxc5 Bg8 40. Rxa5 Rc1 41. b4 Rxc2
+    b4 [b3b4] → -3.47
+        line: 36. b4 Rd2+ 37. Kf1 Bxa4 38. bxa5 Bb5+ 39. Ke1 Rd4 40. Re6 Kg8 41. Rb6 Re4+
+    Re8+ [e3e8] → -8.50 (check)
+        line: 36. Re8+ Bxe8 37. c3 Bd7 38. b4 Bc6 39. bxa5 Bb7 40. Kf3 Kg8 41. Kg3 Rb1
+
+
+=== LEVEL 391 ===
+Lichess puzzle ixwSp, rating 2401, themes: advantage middlegame short
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 5rk1/p4pp1/3r3p/1pp2q2/2n5/P1N1BNP1/1P3K2/R1Q3R1 w - - 0 31
+Setup move: 31. Nxb5  [c3b5] (captures pawn)
+
+PUZZLE START (Black to move): 5rk1/p4pp1/3r3p/1Np2q2/2n5/P3BNP1/1P3K2/R1Q3R1 b - - 0 31
+  White: Kf2 Qc1 Ra1 Rg1 Be3 Nb5 Nf3 a3 g3 b2
+  Black: Kg8 Qf5 Rf8 Rd6 Nc4 a7 f7 g7 h6 c5
+  Material: White 31, Black 27 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 31... Ne5 32. Bf4 Nd3+
+
+--- ply 1: SOLVER (Black) plays Ne5 [c4e5] ---
+  After it, the knight on e5 now attacks: knight f3 (defended); can be captured by knight f3; defended by queen f5
+  Material after: White 31, Black 27
+  Threat (what Black would play if White passed): 32... Qxf3+ 33. Ke1 Nd3+ 34. Kd2 Nxc1+ 35. Nxd6 Nb3+ 36. Kd3 Nxa1 37. Rxa1 Qd5+ 38. Ke2 → +9.83
+  Engine scores for Black's options here (51 legal; solver's point of view, best first, then other checks/captures):
+    Ne5 [c4e5] → +3.20 (SOLUTION)
+        line: 31... Ne5 32. Bf4 Nd3+ 33. Kg2 Nxc1 34. Nxd6 Qc2+ 35. Kh1 Nd3 36. Rg2 Qb3 37. Nd2
+    Rf6 [d6f6] → -5.66
+        line: 31... Rf6 32. Bf4 Ne5 33. Nxe5 Qxe5 34. Qc3 Qf5 35. Rad1 g5 36. Nc7 gxf4 37. gxf4+
+    Qg4 [f5g4] → -6.45
+        line: 31... Qg4 32. Nxd6 Nxd6 33. Bf4 Ne4+ 34. Kg2
+    Nd2 [c4d2] → -6.70
+        line: 31... Nd2 32. Bxd2 Rd3 33. Be3 Re8 34. Re1 g5 35. Qc4 h5 36. Nc3 Re6 37. Re2
+    Nxe3 [c4e3] → -6.79 (captures bishop)
+        line: 31... Nxe3 32. Nxd6 Ng4+ 33. Kg2 Qe6 34. Re1 Qxd6 35. Qc4 Nf6 36. Re2 Nh5 37. Ne5
+    a6 [a7a6] → -6.81
+        line: 31... a6 32. Nxd6 Nxd6 33. Re1 Ne4+ 34. Kg2 g5 35. Rf1 g4 36. Bf4
+    Nxb2 [c4b2] → -7.58 (captures pawn)
+        line: 31... Nxb2 32. Nxd6 Nd3+ 33. Kg2 Qe6 34. Qc2 Qxd6 35. Rad1 Rd8 36. Qc4 Qd5 37. Qxd5
+    Rd2+ [d6d2] → -8.11 (check)
+        line: 31... Rd2+ 32. Bxd2 Ne5 33. Qc3 Ng4+ 34. Kg2 Rd8 35. Rae1 Rd3 36. Re8+ Kh7 37. Qxd3
+    Qxf3+ [f5f3] → -8.31 (captures knight, check)
+        line: 31... Qxf3+ 32. Kxf3 Ne5+ 33. Ke2 Re6 34. Qxc5 Ng4 35. Kd2 Rd8+ 36. Bd4 Re5 37. Qc3
+    Nxa3 [c4a3] → -9.04 (captures pawn)
+        line: 31... Nxa3 32. Nxd6 Qc2+ 33. Nd2 Rd8 34. Rxa3 Qxc1 35. Rxc1 Rxd6 36. Nc4 Re6 37. Bxc5
+    Qc2+ [f5c2] → -10.00 (check)
+        line: 31... Qc2+ 32. Qxc2 Nxe3 33. Kxe3 Rb6 34. Nc3 Rfb8 35. Ra2 g5 36. Nd5 Re8+ 37. Kd2
+
+--- ply 2: OPPONENT (White) plays Bf4 [e3f4] ---
+  After it, the bishop on f4 now attacks: pawn h6 (defended), knight e5 (defended); can be captured by queen f5; defended by pawn g3, queen c1
+  Material after: White 31, Black 27
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Bf4 [e3f4] → +2.74 (SOLUTION)
+        line: 32. Bf4 Nd3+ 33. Kg2 Nxc1 34. Nxd6 Qc2+ 35. Kh1 Nd3 36. Rg2 Qb3 37. Nd2 Qd5
+    Kg2 [f2g2] → +6.47
+        line: 32. Kg2 Qxf3+ 33. Kh3 Rd5 34. Qf1 Qxe3 35. Nc3 Rd2 36. Qf4 Qxf4 37. gxf4 Nd3
+    Nxd6 [b5d6] → +6.95 (captures rook)
+        line: 32. Nxd6 Qxf3+ 33. Ke1 Nd3+ 34. Kd2 Nxc1 35. Raxc1 Qd5+ 36. Kc2 Qxd6 37. Rcd1 Qg6+
+    Rg2 [g1g2] → +7.13
+        line: 32. Rg2 Nd3+ 33. Kg1 Nxc1 34. Nxd6 Qxf3 35. Bxc1 Qd1+ 36. Kh2 Qxd6 37. Bd2 Qe5
+    Ke1 [f2e1] → +7.22
+        line: 32. Ke1 Nd3+ 33. Kd2 Nxc1+ 34. Nxd6 Qd3+ 35. Kxc1 Qxe3+ 36. Kc2 Qxf3 37. Rad1 Rb8
+
+--- ply 3: SOLVER (Black) plays Nd3+ [e5d3] ---
+  gives check
+  After it, the knight on d3 now attacks: bishop f4 (defended), pawn b2 (defended), king f2, queen c1 (defended)
+  Material after: White 31, Black 27
+  White's legal replies: Ke3, Kg2, Kf1, Ke2
+  Engine scores for Black's options here (49 legal; solver's point of view, best first, then other checks/captures):
+    Nd3+ [e5d3] → +2.79 (SOLUTION, check)
+        line: 32... Nd3+ 33. Kg2 Nxc1 34. Nxd6 Qc2+ 35. Kh1 Nd3 36. Rg2 Qb3 37. Nd2 Qe6 38. N6c4
+    Ng4+ [e5g4] → -3.73 (check)
+        line: 32... Ng4+ 33. Kg2 Rd3 34. Nc3 Rfd8 35. Re1 Qh5 36. Rd1 g5 37. Rxd3 Rxd3 38. Ne4
+    Rd3 [d6d3] → -5.05
+        line: 32... Rd3
+    Ra8 [f8a8] → -5.69
+        line: 32... Ra8 33. Nxd6
+    Rf6 [d6f6] → -5.72
+        line: 32... Rf6 33. Nxe5 Qxe5 34. Rg2 c4 35. Nc3 Re8 36. Qd2 Qc5+ 37. Kf1 g5 38. Re1
+    Rd5 [d6d5] → -5.74
+        line: 32... Rd5 33. Bxe5 Rd3 34. Bf4 Re8 35. Nc3
+    Nxf3 [e5f3] → -7.82 (captures knight)
+        line: 32... Nxf3 33. Nxd6 Qd5 34. Qc4 Qxc4 35. Nxc4 Nxg1 36. Kxg1 Re8 37. b3 Re6 38. Rd1
+    Rd2+ [d6d2] → -8.01 (check)
+        line: 32... Rd2+ 33. Qxd2 Nd3+ 34. Kf1 Qd5 35. Nbd4 cxd4 36. Qxd3 Ra8 37. Rg2 Qd8 38. Re1
+    Qxf4 [f5f4] → -8.24 (captures bishop)
+        line: 32... Qxf4 33. gxf4 Nd3+ 34. Kf1 Nxc1 35. Nxd6 Nb3 36. Rd1 Na1 37. Rxa1 Rb8 38. Nc4
+    Qc2+ [f5c2] → -10.77 (check)
+        line: 32... Qc2+ 33. Qxc2 Nd3+ 34. Kf1 Rd5 35. Nxa7 Rfd8 36. Rg2 R8d7 37. Nb5 Rh5 38. Rh2
+
+
+=== LEVEL 392 ===
+Lichess puzzle VOC8m, rating 2411, themes: crushing fork middlegame short
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): r7/p1k1p2q/1pp2p2/2n5/1P3b1P/Q7/P1P2PP1/3R1RK1 b - - 0 24
+Setup move: 24... Qxh4  [h7h4] (captures pawn)
+
+PUZZLE START (White to move): r7/p1k1p3/1pp2p2/2n5/1P3b1q/Q7/P1P2PP1/3R1RK1 w - - 0 25
+  White: Kg1 Qa3 Rd1 Rf1 b4 a2 c2 f2 g2
+  Black: Kc7 Qh4 Ra8 Bf4 Nc5 a7 e7 b6 c6 f6
+  Material: White 24, Black 25 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 25. g3 Bxg3 26. fxg3
+
+--- ply 1: SOLVER (White) plays g3 [g2g3] ---
+  After it, the pawn on g3 now attacks: bishop f4 (defended), queen h4 (undefended); can be captured by bishop f4, queen h4; defended by queen a3, pawn f2
+  Material after: White 24, Black 25
+  Threat (what White would play if Black passed): 25. gxh4 Ne4 26. Rd3 Nd2 27. Rd1 Rg8+ 28. Kh1 Kb8 29. R3xd2 Bxd2 30. Rxd2 Rg4 → +8.54
+  Engine scores for White's options here (32 legal; solver's point of view, best first, then other checks/captures):
+    g3 [g2g3] → +5.89 (SOLUTION)
+        line: 25. g3 Qg4 26. bxc5 b5 27. Rfe1 Be5 28. Kg2 Qf5 29. Qd3 Qxd3 30. Rxd3 Rg8
+    Rfe1 [f1e1] → -1.10
+        line: 25. Rfe1 Qh2+ 26. Kf1 Nd7 27. Rxe7 Bd6 28. Re6 Qh1+ 29. Ke2 Qh5+ 30. Ke1 Bf8
+    Qh3 [a3h3] → -6.14
+        line: 25. Qh3 Qxh3 26. gxh3 Rg8+ 27. Kh1 Ne4 28. Rd3 Bd6 29. Ra3 Kb7 30. Rd3 b5
+    Rd7+ [d1d7] → -8.81 (check)
+        line: 25. Rd7+ Nxd7 26. Qh3 Qxh3 27. gxh3 f5 28. Rd1 a5 29. Rxd7+ Kxd7 30. b5 Kc7
+    Qg3 [a3g3] → -9.50
+        line: 25. Qg3 Bxg3 26. fxg3 Qxb4 27. a3 Qc3 28. Rfe1 Re8 29. g4 Qa5 30. Rf1 Kb8
+    Qxa7+ [a3a7] → -10.64 (captures pawn, check)
+        line: 25. Qxa7+ Rxa7 26. Rfe1 Qh2+ 27. Kf1 Qh1+ 28. Ke2 Qxg2 29. bxc5 bxc5 30. Ra1 Qg4+
+    bxc5 [b4c5] → solver gets mated in 1 (captures knight)
+        line: 25. bxc5 Qh2#
+
+--- ply 2: OPPONENT (Black) plays Bxg3 [f4g3] ---
+  captures pawn on g3
+  After it, the bishop on g3 now attacks: pawn f2 (defended); can be captured by queen a3, pawn f2; defended by queen h4
+  Material after: White 23, Black 25
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    Qh3 [h4h3] → +5.52
+        line: 25... Qh3 26. bxc5 Kb7 27. Rfe1 e5 28. cxb6 axb6 29. Qe7+ Ka6
+    Qg4 [h4g4] → +6.22
+        line: 25... Qg4 26. bxc5 b5 27. Rfe1 Be5 28. f4 Qh3 29. fxe5 fxe5 30. Qf3 Rh8 31. Qg2
+    Rg8 [a8g8] → +6.36
+        line: 25... Rg8 26. Qxa7+ Nb7 27. Rd7+ Kxd7 28. Qxb7+ Bc7 29. Rd1+ Ke8 30. Qc8+ Kf7 31. Qxg8+
+    Qh7 [h4h7] → +6.87
+        line: 25... Qh7 26. bxc5 a5 27. cxb6+ Kxb6 28. Qb3+ Kc7 29. Rd7+ Kxd7 30. Qb7+ Ke8 31. Qxa8+
+    Qh5 [h4h5] → +7.14
+        line: 25... Qh5 26. bxc5 Qxc5 27. Qxc5 bxc5 28. gxf4 Rg8+ 29. Kh2 e5 30. Rd3 Rh8+ 31. Kg2
+
+--- ply 3: SOLVER (White) plays fxg3 [f2g3] ---
+  captures bishop on g3
+  After it, the pawn on g3 now attacks: queen h4 (undefended); can be captured by queen h4; defended by queen a3
+  Material after: White 23, Black 22
+  Threat (what White would play if Black passed): 26. gxh4 Rg8+ 27. Kf2 Ne4+ 28. Ke1 Kb8 29. Qf3 Nd6 30. Rh1 Nf7 → +10.48
+  Engine scores for White's options here (32 legal; solver's point of view, best first, then other checks/captures):
+    fxg3 [f2g3] → +7.25 (SOLUTION, captures bishop)
+        line: 26. fxg3 Qh3 27. bxc5 b5 28. Rd2 Qe6 29. Qf3 Qe5 30. Re2 Qxc5+ 31. Rff2
+    Qxg3+ [a3g3] → +0.15 (captures bishop, check)
+        line: 26. Qxg3+ Qxg3+ 27. fxg3 Nd7 28. a4 a5 29. b5 cxb5 30. axb5 a4 31. Rfe1 Ne5
+    Rd7+ [d1d7] → -7.59 (check)
+        line: 26. Rd7+ Nxd7 27. Qxg3+ Qxg3+ 28. fxg3 Ne5 29. Rd1 a6 30. Rd4 Rh8 31. Kg2 Rd8
+    Kg2 [g1g2] → -7.97
+        line: 26. Kg2 Be5 27. Rfe1 Ne6 28. Qb3 Nf4+ 29. Kf3 Qh3+ 30. Ke4 Qg2+ 31. f3 Qg6+
+    Qxa7+ [a3a7] → -15.18 (captures pawn, check)
+        line: 26. Qxa7+ Rxa7 27. Kg2 Ra3 28. Rd3 Nxd3 29. fxg3 Ne1+ 30. Kf2 Qxg3+ 31. Ke2 Qe3+
+    Rfe1 [f1e1] → solver gets mated in 2
+        line: 26. Rfe1 Qh2+ 27. Kf1 Qxf2#
+    bxc5 [b4c5] → solver gets mated in 1 (captures knight)
+        line: 26. bxc5 Qh2#
+
+
+=== LEVEL 393 ===
+Lichess puzzle CGdMP, rating 2424, themes: crushing endgame pin rookEndgame short
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 8/8/8/1p3kp1/8/r1P5/P1R3K1/8 w - - 0 45
+Setup move: 45. Kg3  [g2g3]
+
+PUZZLE START (Black to move): 8/8/8/1p3kp1/8/r1P3K1/P1R5/8 b - - 1 45
+  White: Kg3 Rc2 c3 a2
+  Black: Kf5 Ra3 b5 g5
+  Material: White 7, Black 7 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 45... b4 46. Kg2 bxc3
+
+--- ply 1: SOLVER (Black) plays b4 [b5b4] ---
+  After it, the pawn on b4 now attacks: pawn c3 (defended); can be captured by pawn c3; defended by nothing
+  Material after: White 7, Black 7
+  Threat (what Black would play if White passed): 46... Rxc3+ 47. Kf2 Rxc2+ 48. Ke3 Rc3+ 49. Ke2 Ke4 50. Kd2 g4 51. a3 Rxa3 52. Ke2 → +7.88
+  Engine scores for Black's options here (15 legal; solver's point of view, best first, then other checks/captures):
+    b4 [b5b4] → +4.41 (SOLUTION)
+        line: 45... b4 46. Kf2 bxc3 47. Ke3 g4 48. Rc1 c2+ 49. Kd2 Rxa2 50. Rf1+ Kg5 51. Rf7
+    Kg6 [f5g6] → +0.05
+        line: 45... Kg6 46. Kh2 g4 47. Rb2 Kg5 48. Rxb5+ Kf4 49. Rb2 Kf3 50. Kg1 Ra4 51. Rf2+
+    Kf6 [f5f6] → +0.05
+        line: 45... Kf6 46. Kf2 Kf5 47. Rb2 Rxc3 48. Rxb5+ Kg4 49. a4 Rc2+ 50. Kg1 Kh4 51. Rb8
+    Ra4 [a3a4] → +0.02
+        line: 45... Ra4 46. Rd2 Rg4+ 47. Kf2 Rc4 48. Rd5+ Kf4 49. Rxb5
+    Ra8 [a3a8] → +0.01
+        line: 45... Ra8 46. Rd2 Ke4 47. Rd4+ Ke5 48. Kf2 Rc8
+    Ke4 [f5e4] → 0.00
+        line: 45... Ke4 46. Rb2 Rxc3+ 47. Kf2 Kf4 48. Rb4+ Rc4 49. Rxb5 Rc2+ 50. Kg1 Rc1+ 51. Kg2
+    Rxa2 [a3a2] → -6.43 (captures pawn)
+        line: 45... Rxa2 46. Rxa2 Ke4 47. Rd2 Ke3 48. Rd5 Ke4 49. Rxb5 Ke3 50. Rd5 Ke4 51. Rc5
+    Rxc3+ [a3c3] → -6.58 (captures pawn, check)
+        line: 45... Rxc3+ 46. Rxc3 Ke6 47. Rc5 b4 48. Rb5 b3 49. Rxb3 Kd7 50. a4 Ke7 51. Rb5
+
+--- ply 2: OPPONENT (White) plays Kg2 [g3g2] ---
+  Material after: White 7, Black 7
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Kf2 [g3f2] → +4.85
+        line: 46. Kf2 bxc3 47. Ke3 g4 48. Kd4 g3 49. Kc4 Ra8 50. Kb5 Rc8 51. a4 Kg4
+    Rf2+ [c2f2] → +4.97 (check)
+        line: 46. Rf2+ Ke4 47. Kg4 bxc3 48. Kxg5 Ra5+ 49. Kf6 Kd3 50. Rf3+ Kc2 51. Rf2+ Kb1
+    Kg2 [g3g2] → +5.01 (SOLUTION)
+        line: 46. Kg2 bxc3 47. Kf3 g4+ 48. Ke3 g3 49. Kf3 g2 50. Kxg2 Ke4 51. Re2+ Kd3
+    Rd2 [c2d2] → +5.27
+        line: 46. Rd2 bxc3 47. Rd5+ Ke4 48. Rc5 Kd3 49. Kg4 c2 50. Rxc2 Kxc2 51. Kxg5 Rf3
+    Rb2 [c2b2] → +5.31
+        line: 46. Rb2 bxc3 47. Rb5+ Ke4 48. Kg4 Kd4
+
+--- ply 3: SOLVER (Black) plays bxc3 [b4c3] ---
+  captures pawn on c3
+  After it, the pawn on c3 can be captured by rook c2; defended by rook a3
+  Material after: White 6, Black 7
+  Threat (what Black would play if White passed): 47... Ke4 48. Kg3 Kd3 49. Rc1 Kd2 50. Rg1 Ra4 51. Rg2+ Kd3 52. Kh3 Rh4+ 53. Kg3 → +5.37
+  Engine scores for Black's options here (18 legal; solver's point of view, best first, then other checks/captures):
+    bxc3 [b4c3] → +4.54 (SOLUTION, captures pawn)
+        line: 46... bxc3 47. Kf3 g4+ 48. Ke3 g3 49. Kf3 g2 50. Kxg2 Ke4 51. Re2+ Kd3 52. Kf2
+    Ra7 [a3a7] → +0.05
+        line: 46... Ra7 47. cxb4 Ra4 48. Rb2 Ke6 49. Kf3 Kd6 50. Kg4 Kc6 51. Kxg5 Kb5 52. Kf4
+    Rxc3 [a3c3] → +0.01 (captures pawn)
+        line: 46... Rxc3 47. Rf2+ Kg4 48. Rb2 Rc4 49. Rb3 Rc2+ 50. Kg1 Kh4 51. Rxb4+ g4 52. Rb1
+    b3 [b4b3] → 0.00
+        line: 46... b3 47. axb3 Rxb3 48. c4 Rb7 49. c5 Ke4 50. Kg3 Rc7 51. c6 Rc8 52. Kg4
+    Ke4 [f5e4] → 0.00
+        line: 46... Ke4 47. cxb4 Kd3 48. Rf2 Kc4 49. Kh2 Kxb4 50. Rc2 Ra8 51. a3+ Rxa3 52. Rf2
+    Ra4 [a3a4] → 0.00
+        line: 46... Ra4 47. cxb4 Rxb4 48. a3 Re4 49. Rf2+ Kg4 50. Rc2 Ra4 51. Rc3 Kf4
+    Rxa2 [a3a2] → -4.79 (captures pawn)
+        line: 46... Rxa2 47. Rxa2 bxc3 48. Rc2 Kf4 49. Rc1 Ke5 50. Rxc3 Kd5 51. Rc1 Ke5 52. Kf3
+
+
+=== LEVEL 394 ===
+Lichess puzzle HDuUG, rating 2436, themes: clearance crushing endgame short
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): 8/1k4p1/1pn1q3/p1pNpP2/P3Q3/7P/6P1/6K1 b - - 0 36
+Setup move: 36... Qe8  [e6e8]
+
+PUZZLE START (White to move): 4q3/1k4p1/1pn5/p1pNpP2/P3Q3/7P/6P1/6K1 w - - 1 37
+  White: Kg1 Qe4 Nd5 f5 a4 h3 g2
+  Black: Kb7 Qe8 Nc6 g7 b6 a5 c5 e5
+  Material: White 16, Black 17 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 37. f6 gxf6 38. Qh7+
+
+--- ply 1: SOLVER (White) plays f6 [f5f6] ---
+  After it, the pawn on f6 now attacks: pawn g7 (undefended); can be captured by pawn g7; defended by knight d5
+  Material after: White 16, Black 17
+  Threat (what White would play if Black passed): 37. Qh7 Qd8 38. Qxg7+ Kb8 39. f7 Qxd5 40. f8=Q+ Nd8 41. Kh2 Qd4 42. Qg3 c4 → +8.91
+  Engine scores for White's options here (30 legal; solver's point of view, best first, then other checks/captures):
+    f6 [f5f6] → +4.91 (SOLUTION)
+        line: 37. f6 gxf6 38. Qh7+ Ne7 39. Qxe7+ Qxe7 40. Nxe7 c4 41. Nd5 Kc6 42. Nc3 Kc5
+    h4 [h3h4] → +0.10
+        line: 37. h4 Nd4 38. f6 gxf6 39. Nxf6+ Qc6 40. h5 c4 41. Kf2 c3 42. Ke1 Ne6
+    Nf4 [d5f4] → +0.05
+        line: 37. Nf4 c4 38. Nd5 Qd7 39. h4 Nd4 40. Nc3+ Ka7 41. Qxe5 Nxf5 42. Nb5+ Ka6
+    Kf1 [g1f1] → +0.05
+        line: 37. Kf1 Nd4 38. Nc3+ Ka7 39. Kg1 b5 40. axb5 Nxb5 41. Nxb5+ Qxb5 42. Qxe5
+    Kh1 [g1h1] → +0.05
+        line: 37. Kh1 Nd4 38. Nc3+ Qc6 39. Qxe5 Qc7 40. Qe4+ Qc6 41. Qe7+ Ka6 42. Qxg7 Nxf5
+    Nc3 [d5c3] → +0.03
+        line: 37. Nc3 Qd7 38. Nb5 Qd1+ 39. Kf2 Qd2+ 40. Kf3 c4 41. Qxc4 Nd4+ 42. Nxd4 Qf4+
+    Nxb6 [d5b6] → -6.68 (captures pawn)
+        line: 37. Nxb6 Kxb6 38. h4 Qh5 39. Kf2 Kc7 40. Ke1 Qf7 41. g4 c4 42. h5 c3
+    Qxe5 [e4e5] → -12.73 (captures pawn)
+        line: 37. Qxe5 Qxe5 38. Nxb6 Kxb6 39. h4 Nd4 40. h5 Nxf5 41. h6 Qe1+ 42. Kh2 Qh4+
+
+--- ply 2: OPPONENT (Black) plays gxf6 [g7f6] ---
+  captures pawn on f6
+  After it, the pawn on f6 can be captured by knight d5; defended by nothing
+  Material after: White 15, Black 17
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    gxf6 [g7f6] → +1.67 (SOLUTION, captures pawn)
+        line: 37... gxf6 38. Qh7+ Ne7 39. Qxe7+ Qxe7 40. Nxe7 b5 41. axb5 Kb6 42. Nd5+ Kxb5 43. h4
+    Qd7 [e8d7] → +6.65
+        line: 37... Qd7 38. Qh7 Qxd5 39. Qxg7+ Ka6 40. f7 Qd4+ 41. Kh1 Qxa4 42. f8=Q Qe4 43. Qg3
+    Qf7 [e8f7] → +6.65
+        line: 37... Qf7 38. Qh7 Qxd5 39. Qxg7+ Ka6 40. f7 Qd4+ 41. Kh1 Qxa4 42. f8=Q Qe4 43. Qg3
+    c4 [c5c4] → +7.15
+        line: 37... c4 38. fxg7 c3 39. Nxc3 Qg8 40. Qg4 Nd4 41. Qd7+ Ka6 42. Nd5 Ne2+ 43. Kf2
+    Qd8 [e8d8] → +7.64
+        line: 37... Qd8 38. fxg7 Ka6 39. Qg4 Qg8 40. h4 b5 41. Nf6 Qd8
+
+--- ply 3: SOLVER (White) plays Qh7+ [e4h7] ---
+  gives check
+  After it, the queen on h7 now attacks: king b7
+  Material after: White 15, Black 17
+  Engine scores for White's options here (32 legal; solver's point of view, best first, then other checks/captures):
+    Qh7+ [e4h7] → +4.72 (SOLUTION, check)
+        line: 38. Qh7+ Ne7 39. Qxe7+ Qxe7 40. Nxe7 b5 41. axb5 Kb6 42. Nd5+ Kxb5 43. h4 a4
+    Nxf6 [d5f6] → +0.27 (captures pawn)
+        line: 38. Nxf6 Qe6 39. Nd5 Nd4 40. h4 Qf5 41. Nc3+ Qxe4 42. Nxe4 Nf5 43. h5 Nh6
+    h4 [h3h4] → -0.09
+        line: 38. h4 Qf7 39. g4 Ka7 40. Ne3 Nd4 41. h5 f5 42. Nxf5 c4 43. Nxd4 exd4
+    g4 [g2g4] → -0.10
+        line: 38. g4 Nd4 39. Qh7+ Kc6 40. Nxf6 Qe6 41. Qe4+ Kd6 42. g5 c4 43. Qa8 Nc6
+    Qb1 [e4b1] → -0.33
+        line: 38. Qb1 Qd8 39. Qh7+ Kb8 40. Qf7 Nb4 41. Nc3 Na6 42. Qd5 Qxd5 43. Nxd5 c4
+    g3 [g2g3] → -0.60
+        line: 38. g3 Qd7 39. g4 Ka7 40. Nxf6
+    Nxb6 [d5b6] → -6.68 (captures pawn)
+        line: 38. Nxb6 Kxb6 39. Qb1+ Kc7 40. Qh7+ Qe7 41. Qxe7+ Nxe7 42. h4 Ng8 43. h5 f5
+    Qxe5 [e4e5] → -14.34 (captures pawn)
+        line: 38. Qxe5 Qxe5 39. Nxb6 Kxb6 40. Kh1 Kc7 41. g4 Qe1+ 42. Kg2 Nd4 43. h4 Qe2+
+
+
+=== LEVEL 395 ===
+Lichess puzzle qVXbn, rating 2471, themes: crushing endgame pawnEndgame quietMove short zugzwang
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 8/7p/8/3kppp1/8/2PK1P1P/6P1/8 w - - 0 46
+Setup move: 46. g4  [g2g4]
+
+PUZZLE START (Black to move): 8/7p/8/3kppp1/6P1/2PK1P1P/8/8 b - - 0 46
+  White: Kd3 g4 c3 f3 h3
+  Black: Kd5 h7 e5 f5 g5
+  Material: White 4, Black 4 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 46... f4 47. Ke2 e4
+
+--- ply 1: SOLVER (Black) plays f4 [f5f4] ---
+  Material after: White 4, Black 4
+  Engine scores for Black's options here (9 legal; solver's point of view, best first, then other checks/captures):
+    f4 [f5f4] → +6.01 (SOLUTION)
+        line: 46... f4 47. c4+ Kc5 48. Kc3 h6 49. Kd3 Kb4 50. Ke4 Kxc4 51. Kxe5 Kd3 52. h4
+    fxg4 [f5g4] → -5.22 (captures pawn)
+        line: 46... fxg4 47. hxg4 h6 48. c4+ Kc5 49. Kc3 Kd6 50. Kb4 e4 51. fxe4 h5 52. gxh5
+    Ke6 [d5e6] → -5.40
+        line: 46... Ke6 47. gxf5+ Kxf5 48. Ke3 Ke6 49. Ke4 h6 50. c4 Kd6 51. Kf5 Kc5 52. Kg6
+    Kc5 [d5c5] → -5.66
+        line: 46... Kc5 47. gxf5 Kd5 48. c4+ Kd6 49. Ke4 h5 50. c5+ Kxc5 51. Kxe5 g4 52. fxg4
+    e4+ [e5e4] → -5.81 (check)
+        line: 46... e4+ 47. fxe4+ fxe4+ 48. Ke3 h6 49. c4+ Ke5 50. c5 Kd5 51. c6 Kxc6 52. Kxe4
+    Kc6 [d5c6] → -5.81
+        line: 46... Kc6 47. gxf5 Kd5 48. Ke3 h5 49. c4+ Kd6 50. Ke4 h4 51. c5+ Kxc5 52. Kxe5
+
+--- ply 2: OPPONENT (White) plays Ke2 [d3e2] ---
+  Material after: White 4, Black 4
+  White's defences (solver's point of view; the solution reply is the toughest):
+    c4+ [c3c4] → +5.50 (check)
+        line: 47. c4+ Kc5 48. Ke4 Kxc4 49. Kxe5 Kd3 50. Kf5 Ke3 51. Kxg5 Kxf3 52. Kh6 Kg3
+    Kd2 [d3d2] → +6.74
+        line: 47. Kd2 e4 48. fxe4+ Kxe4 49. Ke2 h6 50. Kd2 Kf3 51. c4 Ke4 52. c5 Kd5
+    Ke2 [d3e2] → +6.93 (SOLUTION)
+        line: 47. Ke2 e4 48. fxe4+ Kxe4 49. Kd2 Kf3 50. c4 Ke4 51. c5 Kd5 52. Kd3 Kxc5
+    Kc2 [d3c2] → +7.05
+        line: 47. Kc2 e4 48. fxe4+ Kxe4 49. Kd2 Kf3 50. c4 Ke4 51. c5 Kd5 52. Kd3 Kxc5
+    h4 [h3h4] → +7.15
+        line: 47. h4 gxh4 48. c4+ Kc5 49. Ke2 Kxc4 50. Kf1 Kd4 51. Kg1 Ke3 52. Kf1 Kxf3
+
+--- ply 3: SOLVER (Black) plays e4 [e5e4] ---
+  After it, the pawn on e4 now attacks: pawn f3 (defended); can be captured by pawn f3; defended by king d5
+  Material after: White 4, Black 4
+  Threat (what Black would play if White passed): 48... e3 49. Kd3 Kc5 50. c4 Kb4 51. c5 Kxc5 52. Kc3 Kb5 53. Kd3 Kb4 54. h4 → +8.28
+  Engine scores for Black's options here (8 legal; solver's point of view, best first, then other checks/captures):
+    e4 [e5e4] → +6.10 (SOLUTION)
+        line: 47... e4 48. fxe4+ Kxe4 49. Kd2 Kf3 50. c4 Ke4 51. c5 Kd5 52. Kd3 Kxc5 53. Ke4
+    Kc4 [d5c4] → 0.00
+        line: 47... Kc4 48. Kd2 Kd5 49. Kd3 Kc5 50. Ke2
+    Kc5 [d5c5] → 0.00
+        line: 47... Kc5 48. Kd2 Kd6 49. Kc2 Kc6 50. Kd2
+    Kc6 [d5c6] → 0.00
+        line: 47... Kc6 48. Kd2 Kc5 49. Ke2 Kd6 50. Kd2
+    Ke6 [d5e6] → 0.00
+        line: 47... Ke6 48. Kd2 Kd6 49. Kc2 Kc6 50. Kd2 Kc5 51. Kc2 Kd5 52. Kd3 h6 53. c4+
+    Kd6 [d5d6] → 0.00
+        line: 47... Kd6 48. Kd2 Kd5 49. Kd3 h6 50. c4+ Kc6 51. Kd2 Kb6 52. Kc2 Ka6 53. Kc3
+
+
+=== LEVEL 396 ===
+Lichess puzzle mPoGb, rating 2417, themes: crushing endgame short
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): r4r1k/1p3p1p/p3pNq1/3pP3/5P2/5R1Q/PP4P1/7K b - - 3 30
+Setup move: 30... Rac8  [a8c8]
+
+PUZZLE START (White to move): 2r2r1k/1p3p1p/p3pNq1/3pP3/5P2/5R1Q/PP4P1/7K w - - 4 31
+  White: Kh1 Qh3 Rf3 Nf6 e5 f4 a2 b2 g2
+  Black: Kh8 Qg6 Rc8 Rf8 b7 f7 h7 a6 e6 d5
+  Material: White 22, Black 25 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 31. f5 exf5 32. Rg3
+
+--- ply 1: SOLVER (White) plays f5 [f4f5] ---
+  After it, the pawn on f5 now attacks: pawn e6 (defended), queen g6 (defended); can be captured by pawn e6, queen g6; defended by rook f3, queen h3
+  Material after: White 22, Black 25
+  Threat (what White would play if Black passed): 31. fxg6 Rc1+ 32. Kh2 Rh1+ 33. Kxh1 h5 34. Qxh5+ Kg7 35. Qh7# → solver mates in 5
+  Engine scores for White's options here (34 legal; solver's point of view, best first, then other checks/captures):
+    f5 [f4f5] → +6.40 (SOLUTION)
+        line: 31. f5 exf5 32. Rg3 h5 33. Rxg6 fxg6 34. Kh2 Kg7 35. Qg3 Rc6 36. Nxd5 Re8
+    Kh2 [h1h2] → -0.46
+        line: 31. Kh2 Rg8 32. f5 exf5 33. Nxg8 Rxg8 34. Rxf5 Qe6 35. Qf3 Rg6 36. Rxf7 Qxe5+
+    Rf1 [f3f1] → -1.23
+        line: 31. Rf1 d4 32. f5 exf5 33. Rxf5 Rc6 34. Rh5 Rxf6 35. exf6 Re8 36. Kh2 d3
+    Rg3 [f3g3] → -3.40
+        line: 31. Rg3
+    Qh4 [h3h4] → -3.42
+        line: 31. Qh4
+    Nh5 [f6h5] → -3.70
+        line: 31. Nh5 Qb1+ 32. Kh2 Rc1 33. Ng3 Rg8 34. f5 Rxg3 35. Qxg3
+    Nxd5 [f6d5] → -7.11 (captures pawn)
+        line: 31. Nxd5 Rc1+ 32. Kh2 exd5 33. Qh4 Rc6 34. Rg3 Qh6 35. Qxh6 Rxh6+ 36. Rh3 Rxh3+
+    Qxh7+ [h3h7] → -7.24 (captures pawn, check)
+        line: 31. Qxh7+ Qxh7+ 32. Nxh7 Kxh7 33. f5 exf5 34. Rxf5 Rh8 35. Rg5 Rc1+ 36. Kh2 Rc6
+    Nxh7 [f6h7] → -7.35 (captures pawn)
+        line: 31. Nxh7 Qxh7 32. Qxh7+ Kxh7 33. Kg1 Rg8 34. Ra3 Kg7 35. Kf2 Kf8 36. Kf3 Ke7
+    Qxe6 [h3e6] → -10.57 (captures pawn)
+        line: 31. Qxe6 fxe6 32. Kh2 Qh6+ 33. Rh3 Qxf4+ 34. Rg3 Rxf6 35. exf6 Qh6+ 36. Rh3 Qxf6
+
+--- ply 2: OPPONENT (Black) plays exf5 [e6f5] ---
+  captures pawn on f5
+  After it, the pawn on f5 can be captured by rook f3, queen h3; defended by queen g6
+  Material after: White 21, Black 25
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    exf5 [e6f5] → +6.43 (SOLUTION, captures pawn)
+        line: 31... exf5 32. Rg3 Rc7 33. Rxg6 fxg6 34. Qe3 Rc4 35. Qg5 Kg7 36. Kh2 Kf7 37. Nxd5
+    Rc1+ [c8c1] → +6.83 (check)
+        line: 31... Rc1+ 32. Kh2 exf5 33. Rg3 Rc7 34. Rxg6 fxg6 35. Nxd5 Rc4 36. Nf6 h5 37. Qg3
+    Qg7 [g6g7] → +7.84
+        line: 31... Qg7 32. Rg3 Rg8 33. Rxg7 Rxg7 34. fxe6 fxe6 35. Qxe6 Rd8 36. Qb6 Rc8 37. Kh2
+    Rc7 [c8c7] → +8.94
+        line: 31... Rc7 32. fxg6 fxg6 33. Qg4 h6 34. b4 g5 35. Kh2 Rxf6 36. exf6
+    h5 [h7h5] → +9.86
+        line: 31... h5 32. fxg6 fxg6 33. Qg3 Kg7 34. Qg5 d4 35. Kh2 Ra8 36. Rg3 Rf7 37. Qxg6+
+
+--- ply 3: SOLVER (White) plays Rg3 [f3g3] ---
+  After it, the rook on g3 now attacks: queen g6 (defended); can be captured by queen g6; defended by queen h3
+  Material after: White 21, Black 25
+  Threat (what White would play if Black passed): 32. Rxg6 Rc1+ 33. Kh2 Rh1+ 34. Kxh1 fxg6 35. Qxh7# → solver mates in 4
+  Engine scores for White's options here (35 legal; solver's point of view, best first, then other checks/captures):
+    Rg3 [f3g3] → +6.96 (SOLUTION)
+        line: 32. Rg3 Rc7 33. Rxg6 fxg6 34. Nxd5 Rc6 35. Kh2 Re6 36. Nf4 Rfe8 37. Nxe6 Rxe6
+    Rxf5 [f3f5] → -0.06 (captures pawn)
+        line: 32. Rxf5 Rg8 33. Nxg8 Qxg8 34. Qh5 Qg6 35. Qxg6 fxg6 36. Rf7 Re8 37. Rxb7 Rxe5
+    Kh2 [h1h2] → -0.56
+        line: 32. Kh2 Rc6 33. Rxf5 Rd8 34. Rh5 Rxf6 35. exf6 d4 36. Rh6 Qe4 37. Rh4 Qe5+
+    Nh5 [f6h5] → -3.47
+        line: 32. Nh5 f4 33. Rxf4 Rc4 34. Rf5 Rc1+ 35. Kh2
+    Rf1 [f3f1] → -3.51
+        line: 32. Rf1 f4 33. Kh2 Rc4 34. b3 Qg3+ 35. Qxg3 fxg3+ 36. Kxg3 Rc2
+    a3 [a2a3] → -3.85
+        line: 32. a3 Rc1+ 33. Kh2 f4 34. Rxf4 Qb1 35. Qe3 Rh1+ 36. Kg3 b5 37. Qd4 Rc8
+    Nxd5 [f6d5] → -5.43 (captures pawn)
+        line: 32. Nxd5 Rc1+ 33. Kh2 f4 34. Qh4 Rg8 35. Nxf4 Qg7 36. Qf6 Qxf6 37. exf6 Rc6
+    Qxf5 [h3f5] → -5.87 (captures pawn)
+        line: 32. Qxf5 Qxf5 33. Rxf5 Rfd8 34. Nh5 Kg8 35. Nf6+ Kf8 36. Nxh7+ Ke7 37. Ng5 Rf8
+    Qxh7+ [h3h7] → -7.22 (captures pawn, check)
+        line: 32. Qxh7+ Qxh7+ 33. Nxh7 Kxh7 34. Rh3+ Kg6 35. Rg3+ Kh5 36. Kh2 f4 37. Rg7 a5
+    Nxh7 [f6h7] → -7.79 (captures pawn)
+        line: 32. Nxh7 Qxh7 33. Kg1 Qxh3 34. Rxh3+ Kg7 35. Rg3+ Kh6 36. Kf2 Rc6 37. Kf3 Rg6
+
+
+=== LEVEL 397 ===
+Lichess puzzle cnJj9, rating 2441, themes: advantage master middlegame short
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): r1br2k1/1p2qppp/p1n5/P2p1P2/2B5/3P4/1PPQN1PP/R4RK1 w - - 0 20
+Setup move: 20. f6  [f5f6]
+
+PUZZLE START (Black to move): r1br2k1/1p2qppp/p1n2P2/P2p4/2B5/3P4/1PPQN1PP/R4RK1 b - - 0 20
+  White: Kg1 Qd2 Ra1 Rf1 Bc4 Ne2 f6 a5 d3 b2 c2 g2 h2
+  Black: Kg8 Qe7 Ra8 Rd8 Bc8 Nc6 b7 f7 g7 h7 a6 d5
+  Material: White 32, Black 31 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 20... Qc5+ 21. d4 dxc4
+
+--- ply 1: SOLVER (Black) plays Qc5+ [e7c5] ---
+  gives check
+  After it, the queen on c5 now attacks: pawn a5 (defended), bishop c4 (defended), king g1
+  Material after: White 32, Black 31
+  Engine scores for Black's options here (42 legal; solver's point of view, best first, then other checks/captures):
+    Qc5+ [e7c5] → +2.60 (SOLUTION, check)
+        line: 20... Qc5+ 21. d4 dxc4 22. c3 g6 23. h4 Qh5 24. Rae1 Qxh4 25. Ng3 g5 26. Ne4
+    gxf6 [g7f6] → -3.32 (captures pawn)
+        line: 20... gxf6 21. Bb3 f5 22. Ng3 Qf6 23. Ba4 Kh8 24. Bxc6 bxc6 25. b4 Be6 26. Qf4
+    Qe5 [e7e5] → -3.72
+        line: 20... Qe5 21. Bb3 Re8 22. Nc3 Be6 23. fxg7 Rad8 24. Ba4 Qxg7 25. Rae1 Bh3 26. Rf2
+    Qb4 [e7b4] → -4.05
+        line: 20... Qb4 21. Qg5 g6 22. Bb3 Qf8 23. c3 h6 24. Qg3 Kh7 25. d4 Bf5 26. Nf4
+    Qd6 [e7d6] → -4.13
+        line: 20... Qd6 21. Bb3 gxf6 22. d4 Kh8 23. Nf4 Be6 24. Nh5 Rg8 25. Nxf6 Rg6 26. Rf2
+    Qf8 [e7f8] → -4.39
+        line: 20... Qf8 21. Bb3 g6 22. d4 Rd6 23. Nf4 Bf5 24. Nxd5 Be6 25. c4 Rad8 26. Rae1
+    Qxf6 [e7f6] → -7.91 (captures pawn)
+        line: 20... Qxf6 21. Rxf6 dxc4 22. Rf4 Ne5 23. Re4 Re8 24. Qd1 cxd3 25. Ng3 Bd7 26. cxd3
+    dxc4 [d5c4] → -8.26 (captures bishop)
+        line: 20... dxc4 21. fxe7 Nxe7 22. Qf4 Be6 23. dxc4 Ng6 24. Qg3 h5 25. b3 h4 26. Qg5
+    Qxe2 [e7e2] → -8.36 (captures knight)
+        line: 20... Qxe2 21. Qxe2 Nd4 22. Qe3 dxc4 23. dxc4 Bf5 24. Rfd1 Nc6 25. Qb6 Rxd1+ 26. Rxd1
+    Nxa5 [c6a5] → -10.76 (captures pawn)
+        line: 20... Nxa5 21. fxe7 Re8 22. Bxd5 Rxe7 23. Rxa5 Be6 24. Nc3 Bxd5 25. Nxd5 Ree8 26. Qf4
+    Qe3+ [e7e3] → -11.45 (check)
+        line: 20... Qe3+ 21. Qxe3 gxf6 22. Ba2 Be6 23. Ng3 Ne5 24. Qf4 Rdb8 25. Qxf6 Ng4 26. Qg5+
+
+--- ply 2: OPPONENT (White) plays d4 [d3d4] ---
+  After it, the pawn on d4 now attacks: queen c5 (undefended); can be captured by knight c6, queen c5; defended by queen d2, knight e2
+  Material after: White 32, Black 31
+  White's defences (solver's point of view; the solution reply is the toughest):
+    d4 [d3d4] → +2.41 (SOLUTION)
+        line: 21. d4 dxc4 22. c3 g6 23. h4 Qf8 24. h5 Rd5 25. hxg6 hxg6 26. Nf4 Rf5
+    Kh1 [g1h1] → +4.07
+        line: 21. Kh1 dxc4 22. fxg7 Qd6 23. Rae1 cxd3 24. Nf4 Bf5 25. cxd3 Bg6 26. Nxg6 Qxg6
+    Rf2 [f1f2] → +4.37
+        line: 21. Rf2 dxc4 22. Ng3 g6 23. h4 cxd3 24. cxd3 Qf8 25. h5 Rd4 26. hxg6 hxg6
+    Nd4 [e2d4] → +7.08
+        line: 21. Nd4 Nxd4 22. Qf2 dxc4 23. fxg7 Be6 24. Rae1 Nf3+ 25. gxf3 Qxf2+ 26. Kxf2 cxd3
+    Qe3 [d2e3] → +9.69
+        line: 21. Qe3 Qxe3+ 22. Kh1 dxc4 23. Ng3 cxd3 24. cxd3 Qxd3 25. Ra3 Qd4 26. Rc3 gxf6
+
+--- ply 3: SOLVER (Black) plays dxc4 [d5c4] ---
+  captures bishop on c4
+  Material after: White 29, Black 31
+  Threat (what Black would play if White passed): 22... Nxd4 23. Kh1 Ne6 24. Qc3 g6 25. Rae1 Qg5 26. Ng3 Qd2 27. Qxd2 Rxd2 28. Rd1 → +6.23
+  Engine scores for Black's options here (39 legal; solver's point of view, best first, then other checks/captures):
+    dxc4 [d5c4] → +2.38 (SOLUTION, captures bishop)
+        line: 21... dxc4 22. c3 g6 23. Rae1 Qf8 24. Nf4 Rd6 25. Qf2 Rxf6 26. Qh4 Rd6 27. d5
+    Nxd4 [c6d4] → -1.16 (captures pawn)
+        line: 21... Nxd4 22. Nxd4 dxc4 23. c3 Rd5 24. Rae1 Bf5 25. Re7 gxf6 26. Qe3 Bg6 27. Rxf6
+    Qf8 [c5f8] → -5.60
+        line: 21... Qf8 22. fxg7 Qxg7 23. Bd3 Nxd4 24. Bxh7+ Kxh7 25. Nxd4 Rd6 26. Ra3 Bd7 27. Raf3
+    Qd6 [c5d6] → -5.64
+        line: 21... Qd6 22. Bd3 Nb4 23. Qg5 g6 24. Nf4 Nxd3 25. Nxd3 Re8 26. Ne5 Qf8 27. c3
+    Qb4 [c5b4] → -6.05
+        line: 21... Qb4 22. c3 Qf8 23. fxg7 Qxg7 24. Bb3 Rd6 25. Rf3 Ne7 26. Raf1 Bg4 27. R3f2
+    Qxc4 [c5c4] → -7.70 (captures bishop)
+        line: 21... Qxc4 22. Qg5 Kf8 23. Qxg7+ Ke8 24. Rae1 Qxc2 25. Nc3+ Kd7 26. Qxf7+ Kd6 27. Qxd5+
+    gxf6 [g7f6] → -10.11 (captures pawn)
+        line: 21... gxf6 22. dxc5 dxc4 23. Qh6 Bg4 24. Ra3 Ne5 25. Rg3 f5 26. h3 Rd7 27. Rxf5
+    Qxd4+ [c5d4] → -10.53 (captures pawn, check)
+        line: 21... Qxd4+ 22. Nxd4 Nxd4 23. Qxd4 g5 24. Qd1 Be6 25. Bd3 b6 26. Qh5 Kf8 27. Qh6+
+    Qxa5 [c5a5] → -11.11 (captures pawn)
+        line: 21... Qxa5 22. Qg5 Kf8 23. Rxa5 g6 24. Bxd5 Nxa5 25. Nf4 Rxd5 26. Nxd5 Be6 27. Qh6+
+    Nxa5 [c6a5] → -12.47 (captures pawn)
+        line: 21... Nxa5 22. dxc5 h6 23. fxg7 Kxg7 24. Qc3+ Kg8 25. Qg3+ Kf8 26. Qf4 Be6 27. Qxh6+
+
+
+=== LEVEL 398 ===
+Lichess puzzle 5W8NM, rating 2456, themes: bishopEndgame crushing endgame quietMove short
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 8/2B5/2K1k3/7p/5p2/4bPP1/8/8 w - - 0 53
+Setup move: 53. gxf4  [g3f4] (captures pawn)
+
+PUZZLE START (Black to move): 8/2B5/2K1k3/7p/5P2/4bP2/8/8 b - - 0 53
+  White: Kc6 Bc7 f4 f3
+  Black: Ke6 Be3 h5
+  Material: White 5, Black 4 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 53... h4 54. f5+ Kxf5
+
+--- ply 1: SOLVER (Black) plays h4 [h5h4] ---
+  Material after: White 5, Black 4
+  Threat (what Black would play if White passed): 54... Kf5 55. Bd6 h3 56. Bc5 Bxc5 57. Kxc5 h2 58. Kd5 h1=Q 59. Kd4 Qc1 60. Kd3 → +7.30
+  Engine scores for Black's options here (14 legal; solver's point of view, best first, then other checks/captures):
+    h4 [h5h4] → +6.26 (SOLUTION)
+        line: 53... h4 54. f5+ Kxf5 55. Bh2 h3 56. Kd7 Bf4 57. Bg1 Bg3 58. Ke7 Kf4 59. Kf6
+    Bd4 [e3d4] → +0.19
+        line: 53... Bd4 54. f5+ Kxf5 55. Kd5 Bb2 56. Bg3 Bg7 57. Bh4 Be5 58. Kc4 Kf4 59. Kd5
+    Kf5 [e6f5] → +0.18
+        line: 53... Kf5 54. Bd8 Kxf4 55. Kd5 Kxf3 56. Kc4 Kg4 57. Kd3 Bg5 58. Ke2 Bh4 59. Bxh4
+    Bf2 [e3f2] → +0.15
+        line: 53... Bf2 54. Bd8 Kf5 55. Kd5 Kxf4 56. Kc4 Kxf3 57. Kd3 Bg3 58. Be7 Be5 59. Kd2
+    Ba7 [e3a7] → +0.15
+        line: 53... Ba7 54. f5+ Kxf5 55. Kd5 Be3 56. Kc4 Bf4 57. Bb6 h4 58. Kd3 h3 59. Bg1
+    Bg1 [e3g1] → +0.15
+        line: 53... Bg1 54. f5+ Kxf5 55. Bg3 Be3 56. Kd5 Bf4 57. Bh4 Bc7 58. Kd4 Kf4 59. Bf6
+    Bxf4 [e3f4] → -7.27 (captures pawn)
+        line: 53... Bxf4 54. Bxf4 Kf5 55. Bb8 Ke6 56. Bg3 h4 57. Bd6 Kf5 58. Kd5 Kf6 59. Bh2
+
+--- ply 2: OPPONENT (White) plays f5+ [f4f5] ---
+  gives check
+  After it, the pawn on f5 now attacks: king e6; can be captured by king e6; defended by nothing
+  Material after: White 5, Black 4
+  White's defences (solver's point of view; the solution reply is the toughest):
+    f5+ [f4f5] → +6.72 (SOLUTION, check)
+        line: 54. f5+ Kxf5 55. Kd7 Bf4 56. Bxf4 Kxf4 57. Ke8
+    Kb5 [c6b5] → +7.72
+        line: 54. Kb5 Kf5 55. Kc6 h3 56. Kd7 h2 57. Kd8 h1=Q 58. Be5 Qd1+ 59. Ke7 Qxf3
+    Bd6 [c7d6] → +7.89
+        line: 54. Bd6 Kf5 55. Kd7 h3 56. Ke8 h2 57. Kf8 h1=Q 58. Kg8 Qxf3 59. Bf8 Qh5
+    Bb8 [c7b8] → +7.92
+        line: 54. Bb8 Kf5 55. Kd7 h3 56. Be5 h2 57. Ke8 h1=Q 58. Kf8 Qxf3 59. Bg7 Ke6
+    Be5 [c7e5] → +8.74
+        line: 54. Be5 h3 55. Kb5 h2 56. Kc4 h1=Q 57. Kd3 Qxf3 58. Kc2 Kd5 59. Bc7 Qe4+
+
+--- ply 3: SOLVER (Black) plays Kxf5 [e6f5] ---
+  captures pawn on f5
+  Material after: White 4, Black 4
+  Threat (what Black would play if White passed): 55... Bf4 56. Bxf4 Kxf4 57. Kd5 Kxf3 58. Kc4 Kf4 59. Kd3 h3 60. Kd2 Kf3 61. Kd3 → +5.70
+  Engine scores for Black's options here (4 legal; solver's point of view, best first, then other checks/captures):
+    Kxf5 [e6f5] → +6.31 (SOLUTION, captures pawn)
+        line: 54... Kxf5 55. Bb8 Bf4 56. Bxf4 Kxf4 57. Kc5 h3 58. Kc4 h2 59. Kc3 Kxf3 60. Kd2
+    Ke7 [e6e7] → +0.04
+        line: 54... Ke7 55. Kd5 Bf2 56. f6+ Kf7 57. Ke5 Bg3+ 58. Kf5 Bxc7 59. Kg4 Bg3 60. Kh3
+    Kf6 [e6f6] → 0.00
+        line: 54... Kf6 55. Bd8+ Kxf5 56. Bxh4 Kf4 57. Bg3+ Kxf3 58. Kd5 Bf4 59. Kd4 Bd6 60. Bh4
+    Kf7 [e6f7] → -0.08
+        line: 54... Kf7 55. Kd5 Bf2 56. Bd8 Bg3 57. Bxh4 Bxh4 58. f6 Kxf6 59. Ke4 Bg3 60. f4
+
+
+=== LEVEL 399 ===
+Lichess puzzle sFH7x, rating 2438, themes: advancedPawn crushing defensiveMove endgame rookEndgame short
+The solver plays White. Black makes the first (setup) move, then the solver must find every White move.
+
+Position before the setup move (Black to move): 8/8/6P1/6KP/2k5/8/8/7r b - - 4 58
+Setup move: 58... Rg1+  [h1g1]
+
+PUZZLE START (White to move): 8/8/6P1/6KP/2k5/8/8/6r1 w - - 5 59
+  White: Kg5 g6 h5
+  Black: Kc4 Rg1
+  Material: White 2, Black 5 (p=1 n=b=3 r=5 q=9)
+  White is in check.
+
+FULL SOLUTION: 59. Kf6 Rh1 60. g7
+
+--- ply 1: SOLVER (White) plays Kf6 [g5f6] ---
+  Material after: White 2, Black 5
+  Threat (what White would play if Black passed): 59. h6 Rf1+ 60. Kg7 Rd1 61. h7 Rd8 62. h8=Q Rxh8 63. Kxh8 Kb4 64. g7 Kb5 → +5.51
+  Engine scores for White's options here (5 legal; solver's point of view, best first, then other checks/captures):
+    Kf6 [g5f6] → +2.32 (SOLUTION)
+        line: 59. Kf6 Rh1 60. g7 Rxh5 61. g8=Q+ Rd5 62. Qg1 Rd8 63. Qb6 Rd2 64. Ke5 Re2+
+    Kf5 [g5f5] → 0.00
+        line: 59. Kf5 Kd5 60. Kf6 Rf1+ 61. Ke7 Rg1
+    Kh6 [g5h6] → 0.00
+        line: 59. Kh6 Kd5 60. Kh7 Ke6 61. g7 Kf7 62. h6 Rg4 63. g8=Q+ Rxg8
+    Kf4 [g5f4] → -3.81
+        line: 59. Kf4 Kd5 60. g7 Ke6 61. h6 Kf7 62. h7 Kxg7 63. h8=B+ Kxh8 64. Ke5 Re1+
+    Kh4 [g5h4] → -5.90
+        line: 59. Kh4 Kd5 60. h6 Rxg6 61. h7 Rg1 62. h8=Q Rh1+ 63. Kg4 Rxh8 64. Kf5 Rf8+
+
+--- ply 2: OPPONENT (Black) plays Rh1 [g1h1] ---
+  After it, the rook on h1 now attacks: pawn h5 (undefended)
+  Material after: White 2, Black 5
+  Black's defences (solver's point of view; the solution reply is the toughest):
+    Rh1 [g1h1] → +2.53 (SOLUTION)
+        line: 59... Rh1 60. g7 Rxh5 61. g8=Q+ Kc5 62. Qg6 Rh4
+    Rf1+ [g1f1] → +4.99 (check)
+        line: 59... Rf1+ 60. Kg7 Rc1 61. h6 Kd3 62. h7 Rc8 63. Kh6 Ke3 64. g7 Rc6+ 65. Kg5
+    Kb5 [c4b5] → +5.67
+        line: 59... Kb5 60. g7 Kc5 61. h6 Kb6 62. h7 Rf1+ 63. Kg6 Rg1+ 64. Kf7
+    Kd3 [c4d3] → +5.97
+        line: 59... Kd3 60. g7 Kc4 61. h6 Kc5 62. h7 Rh1 63. Kg6 Rg1+ 64. Kf7 Rh1 65. Kg8
+    Ra1 [g1a1] → +6.00
+        line: 59... Ra1 60. g7 Ra6+ 61. Kg5 Ra8 62. h6 Kd3 63. h7 Ra5+ 64. Kf4 Ra4+ 65. Kf3
+
+--- ply 3: SOLVER (White) plays g7 [g6g7] ---
+  Material after: White 2, Black 5
+  Threat (what White would play if Black passed): 60. g8=Q+ Kd4 61. Qg4+ Ke3 62. Qg3+ Ke4 63. Qg2+ Kf4 64. Qxh1 Ke3 65. h6 Kd4 → +14.77
+  Engine scores for White's options here (9 legal; solver's point of view, best first, then other checks/captures):
+    g7 [g6g7] → +2.33 (SOLUTION)
+        line: 60. g7 Rxh5 61. g8=Q+ Rd5 62. Qf7 Kc5 63. Qa7+ Kb4 64. Ke6 Rd3 65. Ke5 Kc4
+    Ke7 [f6e7] → +0.14
+        line: 60. Ke7 Rxh5 61. g7 Rg5 62. Kf7 Rxg7+ 63. Kxg7 Kd3 64. Kf7 Ke2 65. Ke7 Kd3
+    Ke6 [f6e6] → +0.12
+        line: 60. Ke6 Rxh5 61. g7 Rg5 62. Kf7 Rg3 63. g8=Q Rxg8 64. Kxg8 Kd3 65. Kf7 Ke2
+    Kg5 [f6g5] → 0.00
+        line: 60. Kg5 Kd4 61. g7 Ke5 62. Kg6 Rg1+ 63. Kf7 Rf1+ 64. Ke7 Rg1 65. h6 Rg6
+    Kf7 [f6f7] → 0.00
+        line: 60. Kf7 Rxh5 61. g7 Rg5 62. g8=Q Rxg8 63. Kxg8 Kd3 64. Kf7 Kd4 65. Ke7 Ke3
+    h6 [h5h6] → 0.00
+        line: 60. h6 Rxh6 61. Kf7 Rh2 62. g7 Rf2+ 63. Ke8 Rg2 64. Kf8 Rf2+
+
+
+=== LEVEL 400 ===
+Lichess puzzle dJRwN, rating 2518, themes: advantage discoveredAttack discoveredCheck long middlegame queensideAttack
+The solver plays Black. White makes the first (setup) move, then the solver must find every Black move.
+
+Position before the setup move (White to move): 1r3q2/pb4pk/1r4np/4Np2/2Q2P2/b1N3P1/PPPB3P/2KRR3 w - - 6 28
+Setup move: 28. Nd7  [e5d7]
+
+PUZZLE START (Black to move): 1r3q2/pb1N2pk/1r4np/5p2/2Q2P2/b1N3P1/PPPB3P/2KRR3 b - - 7 28
+  White: Kc1 Qc4 Rd1 Re1 Bd2 Nd7 Nc3 f4 g3 a2 b2 c2 h2
+  Black: Kh7 Qf8 Rb8 Rb6 Bb7 Ba3 Ng6 a7 g7 h6 f5
+  Material: White 34, Black 32 (p=1 n=b=3 r=5 q=9)
+
+FULL SOLUTION: 28... Bxb2+ 29. Kb1 Bxc3+ 30. Nxb6 Bxd2
+
+--- ply 1: SOLVER (Black) plays Bxb2+ [a3b2] ---
+  captures pawn on b2; gives check
+  After it, the bishop on b2 now attacks: knight c3 (defended), king c1; can be captured by king c1; defended by rook b6
+  Material after: White 33, Black 32
+  White's legal replies: Kb1
+  Engine scores for Black's options here (47 legal; solver's point of view, best first, then other checks/captures):
+    Bxb2+ [a3b2] → +3.97 (SOLUTION, captures pawn, check)
+        line: 28... Bxb2+ 29. Kb1 Bxc3+ 30. Nxb6 Bxd2 31. Rxd2 Be4 32. Ka1 Rxb6 33. Rd7 Qa3 34. Rb1
+    Rc8 [b8c8] → -6.79
+        line: 28... Rc8 29. Nxf8+ Nxf8 30. Qb3 Rxb3 31. axb3 Bc5 32. Re5
+    Be4 [b7e4] → -6.80
+        line: 28... Be4
+    Bd5 [b7d5] → -6.83
+        line: 28... Bd5 29. Nxf8+ Nxf8 30. Qxd5 Bxb2+ 31. Kb1 Bxc3+ 32. Qb3 Bf6 33. Ba5 Rb5 34. Rd5
+    Qe7 [f8e7] → -6.89
+        line: 28... Qe7
+    Qd8 [f8d8] → -6.92
+        line: 28... Qd8 29. Nxb6 Bxb2+ 30. Kxb2 Qxb6+ 31. Qb3 Qd8 32. Kc1 Bf3 33. Qa3 Qb6
+    Rxb2 [b6b2] → -7.10 (captures pawn)
+        line: 28... Rxb2 29. Nxf8+ Nxf8 30. Nb1 Rxb1+ 31. Kxb1 Ne6 32. Rxe6 Bd5+ 33. Qb3 Rxb3+ 34. axb3
+    Nxf4 [g6f4] → -9.78 (captures pawn)
+        line: 28... Nxf4 29. Nxf8+ Rxf8 30. bxa3 Ng6 31. Bxh6 Bf3 32. Rd3 Kxh6 33. Rd7 Rbb8
+
+--- ply 2: OPPONENT (White) plays Kb1 [c1b1] ---
+  After it, the king on b1 now attacks: bishop b2 (defended)
+  Material after: White 33, Black 32
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Kb1 [c1b1] → +3.63 (SOLUTION)
+        line: 29. Kb1 Bxc3+ 30. Nxb6 Bxd2 31. Rxd2 Be4 32. Ka1 axb6 33. Qd4 b5 34. Kb2 Rc8
+
+--- ply 3: SOLVER (Black) plays Bxc3+ [b2c3] ---
+  captures knight on c3; gives check
+  After it, the bishop on c3 now attacks: bishop d2 (defended); can be captured by queen c4, bishop d2; defended by nothing
+  Material after: White 30, Black 32
+  Engine scores for Black's options here (46 legal; solver's point of view, best first, then other checks/captures):
+    Bxc3+ [b2c3] → +3.73 (SOLUTION, captures knight, check)
+        line: 29... Bxc3+ 30. Nxb6 Bxd2 31. Rxd2 Be4 32. Ka1 Rxb6 33. Rd7 Qa3 34. Rb1 Nf8 35. Rc7
+    Qa3 [f8a3] → 0.00
+        line: 29... Qa3 30. Na4 Ba6 31. Naxb6 Bxc4 32. Nxc4 Bc3+ 33. Nxb8 Qb4+ 34. Kc1 Qxc4 35. Bxc3
+    Ba3+ [b2a3] → -1.11 (check)
+        line: 29... Ba3+ 30. Nb5 Ba6 31. Nxf8+ Nxf8 32. Bc3 Rxb5+ 33. Ka1 Rb1+ 34. Rxb1 Rxb1+ 35. Rxb1
+    Qd6 [f8d6] → -4.51
+        line: 29... Qd6 30. Nxb6 Ba6 31. Qxa6 Bxc3 32. Bxc3 Rxb6+ 33. Ka1 Rxa6 34. Rxd6 Rxd6 35. Kb2
+    Ba6 [b7a6] → -4.89
+        line: 29... Ba6
+    Bc1+ [b2c1] → -4.96 (check)
+        line: 29... Bc1+ 30. Nxb6 Ba6 31. Qa4 Bxd2 32. Rxd2 Rxb6+ 33. Ka1 Qc8 34. Qd4 Rc6 35. Nb1
+    Nxf4 [g6f4] → -8.17 (captures pawn)
+        line: 29... Nxf4 30. Nxf8+ Kh8 31. Nd7 Bc6 32. Nxb8 Bxc3+ 33. Qb3 Nh5 34. Bxc3 Rxb3+ 35. cxb3
+    Ba1+ [b2a1] → -8.56 (check)
+        line: 29... Ba1+ 30. Kxa1 Qa3 31. Bc1 Rc8 32. Bxa3 Rxc4 33. Nxb6 Rxc3 34. Nd7 Rxa3 35. Nf6+
+
+--- ply 4: OPPONENT (White) plays Nxb6 [d7b6] ---
+  captures rook on b6
+  After it, the knight on b6 can be captured by pawn a7; defended by nothing
+  Material after: White 30, Black 27
+  White's defences (solver's point of view; the solution reply is the toughest):
+    Nxb6 [d7b6] → +3.62 (SOLUTION, captures rook)
+        line: 30. Nxb6 Bxd2 31. Rxd2 Be4 32. Rd7 Rxb6+ 33. Ka1 Qa3 34. Rb1 Nf8 35. Rc7 Ne6
+    Qb3 [c4b3] → +7.64
+        line: 30. Qb3 Rxb3+ 31. axb3 Qa3 32. Bxc3 Be4 33. Nf6+ gxf6 34. Rd7+ Kg8 35. Rxe4 fxe4
+    Qb5 [c4b5] → solver mates in 2
+        line: 30. Qb5 Rxb5+ 31. Kc1 Qa3#
+    Qb4 [c4b4] → solver mates in 2
+        line: 30. Qb4 Qxb4+ 31. Kc1 Qa3#
+    Kc1 [b1c1] → solver mates in 1 (ALSO MATES — the app accepts any mate, never call it wrong)
+        line: 30. Kc1 Qa3#
+
+--- ply 5: SOLVER (Black) plays Bxd2 [c3d2] ---
+  captures bishop on d2
+  After it, the bishop on d2 now attacks: pawn f4 (defended), rook e1 (defended); can be captured by rook d1; defended by nothing
+  Material after: White 27, Black 27
+  Threat (what Black would play if White passed): 31... Bd5 32. Qxd5 Rxb6+ 33. Qb3 Rxb3+ 34. axb3 Bxe1 35. Rxe1 Qb4 → +8.76
+  Engine scores for Black's options here (43 legal; solver's point of view, best first, then other checks/captures):
+    Bxd2 [c3d2] → +3.61 (SOLUTION, captures bishop)
+        line: 30... Bxd2 31. Rxd2 Be4 32. Rd7 Qa3 33. Ka1 Rxb6 34. Rb1 Nf8 35. Rc7 Ra6 36. h3
+    Bf3 [b7f3] → -2.78
+        line: 30... Bf3 31. Bxc3 Bxd1 32. Rxd1 Rxb6+ 33. Bb2 Rb7 34. Rd3 Qe7 35. a3 Rc7 36. Qd5
+    Bd5 [b7d5] → -3.38
+        line: 30... Bd5 31. Qxc3 Rxb6+ 32. Ka1 Ra6 33. Bc1 Bxa2 34. Bb2 Qf7 35. Re3 Ne7 36. Qe1
+    Be4 [b7e4] → -4.98
+        line: 30... Be4 31. Bxc3 Rxb6+ 32. Ka1 Rc6 33. Qb4 Qf7 34. Rd2 Rc7 35. Qa5 Rb7 36. Rb1
+    Bf6 [c3f6] → -5.11
+        line: 30... Bf6 31. Bb4 Ba6 32. Qb3 Be7 33. Nd7 Rxb4 34. Nxf8+ Bxf8 35. c3 Rxb3+ 36. axb3
+    Ba6 [b7a6] → -5.25
+        line: 30... Ba6 31. Qxc3 Rxb6+ 32. Ka1 Bb7 33. Be3 Rc6 34. Qb3 Rc7 35. Bxa7
+    axb6 [a7b6] → -5.85 (captures knight)
+        line: 30... axb6 31. Bxc3 Rc8 32. Qb3 Rc7 33. Rd4 Be4 34. Rexe4 fxe4 35. Rxe4 Ne7 36. Rc4
+    Qb4+ [f8b4] → -6.71 (check)
+        line: 30... Qb4+ 31. Qxb4 Bxb4 32. Nd7 Bxd2 33. Nxb8 Bxe1 34. Rxe1 h5 35. c4 Be4+ 36. Kc1
+    Nxf4 [g6f4] → -7.15 (captures pawn)
+        line: 30... Nxf4 31. Bxc3 Bf3 32. Qxf4 Bxd1 33. Rxd1 Rxb6+ 34. Ka1 Qf7 35. Bb2 Ra6 36. c4
